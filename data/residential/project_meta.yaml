@@ -1,0 +1,60 @@
+project_id: RES-CRO-2026
+name: Cromwell House
+type: Residential apartment fit-out
+client: Cromwell Street Developments (fictional)
+location:
+  address: 125 Cromwell Street
+  suburb: Collingwood
+  city: Melbourne
+  state: VIC
+  postcode: 3066
+  country: AU
+units: 30
+unit_types:
+  - id: 1B
+    description: 1-bedroom apartment
+    count: 8
+    area_m2_internal: 52
+    area_m2_balcony: 6
+  - id: 2B
+    description: 2-bedroom apartment
+    count: 16
+    area_m2_internal: 78
+    area_m2_balcony: 10
+  - id: 3B
+    description: 3-bedroom apartment (premium upper floors)
+    count: 6
+    area_m2_internal: 108
+    area_m2_balcony: 14
+  - id: Common
+    description: Ground-floor lobby, lift lobbies, corridors, mailroom
+    count: 1
+    area_m2_internal: 220
+schedule:
+  practical_completion: 2026-11-30
+  ffe_install_start: 2026-09-15
+  ffe_install_end: 2026-11-15
+targets:
+  embodied_carbon_kgco2e_per_m2: 600
+  cost_basis: materials_trade_price  # Excludes installation labour, builder margin, preliminaries, freight, GST, design fees
+  budget_aud_materials: 2300000
+  budget_aud_materials_per_unit_average: 76667
+  budget_aud_materials_breakdown_by_unit_type:
+    1B: 42000
+    2B: 70000
+    3B: 105000
+  contingency_aud_materials: 300000
+  # Reference multipliers for back-of-envelope conversion:
+  #   Installed cost (materials + labour) typically ≈ 1.6–1.8 × materials
+  #   All-in fit-out (incl. builder margin + preliminaries + GST) typically ≈ 2.5–4 × materials
+  # Per-product labour_multiplier_typical lives on the products table for precise computation
+team:
+  architect: Studio Albers (fictional)
+  builder: Fenton Construction (fictional)
+  ffe_coordinator: Studio Albers (in-house)
+notes: |
+  Mid-tier owner-occupier focus for inner-north Melbourne. Material palette:
+  warm minimalism — Vic Ash veneer joinery, travertine-look porcelain, brushed
+  brass tapware accents. Lighting brief calls for layered ambient + task; no
+  exposed cables. 3-bedroom apartments occupy the top two floors with upgraded
+  stone (book-matched Calacatta) and additional pendants over dining.

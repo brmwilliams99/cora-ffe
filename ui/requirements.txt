@@ -1,0 +1,12 @@
+# Gradio UI + model-agnostic Foundry backends.
+gradio>=4.44,<6
+anthropic>=0.69            # provides AnthropicFoundry (Claude via Foundry /anthropic)
+azure-ai-inference>=1.0.0b9   # generic Foundry /models chat-completions + tools
+azure-identity>=1.17          # DefaultAzureCredential for Entra ID auth
+python-dotenv>=1.0
+
+# Reused by the imported mcp_server/server.py pipeline code.
+psycopg[binary]>=3.1
+mcp>=1.2.0
+Pillow>=10.0.0
+requests>=2.31

@@ -1,0 +1,13 @@
+# Florence-2 grounding service. torch is installed separately (CPU wheel) in the
+# Dockerfile. transformers is pinned to 4.49 — Florence-2's custom modelling code
+# breaks on transformers 5.x.
+transformers==4.49.0
+accelerate>=0.30
+timm>=1.0.0
+einops>=0.8.0
+pillow>=10.0.0
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2.0
+requests>=2.31
+huggingface_hub>=0.24

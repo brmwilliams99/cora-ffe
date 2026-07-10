@@ -1,0 +1,19 @@
+supplier_id,name,category_primary,contact_name,contact_email,contact_phone,city,website,notes
+SUP-HAL-001,Halcyon Lighting,Lighting,Mia Chen,sales@halcyon-lighting.com.au,(03) 9412 7700,Melbourne VIC,halcyon-lighting.com.au,Made in VIC; family-owned; LED specialists
+SUP-STR-001,Strand Architectural Lighting,Lighting,Tom Whitfield,trade@strand-arch.com.au,(03) 9525 4400,Melbourne VIC,strand-arch.com.au,Premium architectural; trimless and bespoke
+SUP-KAL-001,Kalmar Tapware,Tapware,James Doherty,trade@kalmartapware.com.au,(03) 9870 4422,Melbourne VIC,kalmartapware.com.au,WaterMark-certified; 10yr warranty
+SUP-WEX-001,Wexford Joinery,Joinery,Olivia Park,quotes@wexford.com.au,(03) 9555 2110,Melbourne VIC,wexford.com.au,Custom Vic Ash veneer; FSC-certified
+SUP-EAR-001,Earthworks Tiles,Tiles,Daniel Singh,info@earthworkstiles.com.au,(03) 9663 8800,Melbourne VIC,earthworkstiles.com.au,European import + Aus-made stoneware
+SUP-STO-001,Stoneform Surfaces,Stone,Rebecca Liu,trade@stoneform.com.au,(03) 9421 5500,Melbourne VIC,stoneform.com.au,Engineered + natural stone; in-house fab
+SUP-PER-001,Perrott Sanitaryware,Sanitaryware,Henry Bligh,sales@perrott.com.au,(03) 9376 2100,Melbourne VIC,perrott.com.au,Aus distributor for European bathware brands
+SUP-BRY-001,Bryton Hardware,Hardware,Sasha Lin,trade@brytonhardware.com.au,(03) 9417 8800,Melbourne VIC,brytonhardware.com.au,Solid brass and stainless; lever-handle specialists
+SUP-LUM-001,Lumen Blinds,Window-treatment,Marcus Bell,quotes@lumenblinds.com.au,(03) 9528 3300,Melbourne VIC,lumenblinds.com.au,Made-to-measure; motorised options available
+SUP-NOR-001,Norden Appliances,Appliances,Eva Andersen,trade@norden-au.com.au,(03) 9486 9000,Melbourne VIC,norden-au.com.au,Distributor for German + Italian brands; 5yr warranty
+SUP-MTR-001,Metro Timber Flooring,Flooring,David Yi,info@metrotimber.com.au,(03) 9311 4400,Melbourne VIC,metrotimber.com.au,Engineered + solid; FSC + Responsible Wood certified
+SUP-FUR-001,Furnishary,Furniture,Claire Bennett,trade@furnishary.com.au,(03) 9527 1100,Melbourne VIC,furnishary.com.au,Aus-made upholstery; 8wk lead times typical
+SUP-CAR-001,Carbon Carpets,Flooring,Theo Nguyen,sales@carboncarpets.com.au,(03) 9682 5500,Melbourne VIC,carboncarpets.com.au,NZ wool + recycled PET; cradle-to-cradle certified
+SUP-MIR-001,Mirror & Glass Co.,Glazing,Anika Voss,quotes@mirrorglass.com.au,(03) 9419 7700,Melbourne VIC,mirrorglass.com.au,Bespoke mirrors and frameless shower screens; in-house fab
+SUP-PAI-001,Apex Paint Co.,Finishes,Liam Brodie,trade@apexpaint.com.au,(03) 9329 6600,Melbourne VIC,apexpaint.com.au,Low-VOC interior + exterior; tinted to spec
+SUP-AKO-001,Akoustix Ceiling Systems,Acoustic,Theo Hassan,trade@akoustix.com.au,(03) 9415 3300,Melbourne VIC,akoustix.com.au,Acoustic baffles and panels up to NRC 0.95; hospitality and commercial
+SUP-WRK-001,Workmode,Furniture,Imogen Tate,trade@workmode.com.au,(03) 9489 7700,Melbourne VIC,workmode.com.au,Sit-stand workstations and AFRDI-certified ergonomic task seating
+SUP-FLX-001,Flexus Healthcare Surfaces,Flooring,Carlos Mendez,trade@flexus.com.au,(03) 9670 4400,Melbourne VIC,flexus.com.au,Antimicrobial vinyl flooring and wall protection for NCC Class 9a

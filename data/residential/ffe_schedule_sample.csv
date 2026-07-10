@@ -1,0 +1,175 @@
+item_id,project_id,unit_type,room,category,product_id,finish_specified,qty_per_unit,total_qty,total_cost_aud_materials,status,install_date_required,notes
+RES-1B-EN-HDW-001,RES-CRO-2026,1B,Entry,Hardware,PRD-BRY-ENT-001,Brushed brass,1,8,3080,Specified,2026-10-20,Apartment entry door
+RES-1B-EN-HDW-002,RES-CRO-2026,1B,Entry,Hardware,PRD-BRY-INT-001,Brushed brass,3,24,3480,Specified,2026-10-20,Internal doors: bath; bedroom; storeroom
+RES-1B-LR-LGT-001,RES-CRO-2026,1B,Living,Lighting,PRD-HAL-PND-001,Brushed brass,1,8,3880,Specified,2026-10-01,Above dining table; centred on bench
+RES-1B-LR-LGT-002,RES-CRO-2026,1B,Living,Lighting,PRD-HAL-DWN-001,White trim only,6,48,4560,Specified,2026-10-01,Perimeter and circulation wash
+RES-1B-LR-WIN-001,RES-CRO-2026,1B,Living,Window-treatment,PRD-LUM-BLN-001,Cream,4,32,5920,Specified,2026-11-01,Living window; cordless blockout
+RES-1B-LR-WIN-002,RES-CRO-2026,1B,Living,Window-treatment,PRD-LUM-DRA-001,Natural linen,4,32,7840,Specified,2026-11-01,Living window; sheer over blockout
+RES-1B-LR-FLR-001,RES-CRO-2026,1B,Living,Flooring,PRD-MTR-FLR-001,Vic Ash natural,25,200,29000,Specified,2026-09-20,Living/Dining/Entry/Kitchen continuous
+RES-1B-KT-JOI-001,RES-CRO-2026,1B,Kitchen,Joinery,PRD-WEX-KIT-001,Vic Ash natural,1,8,68000,Approved,2026-09-15,Type A layout per dwg A-301
+RES-1B-KT-STN-001,RES-CRO-2026,1B,Kitchen,Stone,PRD-STO-BEN-001,Calacatta white,3.2,25.6,16640,Specified,2026-09-25,3.2m² per kitchen; waterfall ends
+RES-1B-KT-TIL-001,RES-CRO-2026,1B,Kitchen,Tiles,PRD-EAR-TIL-003,Sage gloss,2.4,19.2,1632,Specified,2026-10-05,Splashback only behind bench
+RES-1B-KT-TAP-001,RES-CRO-2026,1B,Kitchen,Tapware,PRD-KAL-KIT-001,Brushed brass,1,8,4360,Tendered,2026-09-20,Gooseneck single-lever; sink mixer
+RES-1B-KT-HDW-001,RES-CRO-2026,1B,Kitchen,Hardware,PRD-BRY-CAB-001,Brushed brass,8,64,1792,Specified,2026-09-15,Cabinet pull handles across kitchen joinery
+RES-1B-KT-APP-001,RES-CRO-2026,1B,Kitchen,Appliances,PRD-NOR-DSW-001,Integrated,1,8,11600,Specified,2026-10-15,Integrated to kitchen joinery
+RES-1B-KT-APP-002,RES-CRO-2026,1B,Kitchen,Appliances,PRD-NOR-OVN-001,Stainless,1,8,14800,Specified,2026-10-15,Pyrolytic oven; built-in
+RES-1B-KT-APP-003,RES-CRO-2026,1B,Kitchen,Appliances,PRD-NOR-CKT-001,Black glass,1,8,13200,Specified,2026-10-15,Induction cooktop
+RES-1B-KT-APP-004,RES-CRO-2026,1B,Kitchen,Appliances,PRD-NOR-RHD-001,Stainless interior,1,8,10000,Specified,2026-10-15,Concealed undermount; ducted to external
+RES-1B-BA-JOI-001,RES-CRO-2026,1B,Bath,Joinery,PRD-WEX-VAN-001,Vic Ash natural,1,8,17600,Specified,2026-10-08,Wall-hung floating vanity 900mm
+RES-1B-BA-SAN-001,RES-CRO-2026,1B,Bath,Sanitaryware,PRD-PER-BAS-001,White gloss,1,8,3080,Specified,2026-10-08,Wall-hung; matches vanity cutout
+RES-1B-BA-TAP-001,RES-CRO-2026,1B,Bath,Tapware,PRD-KAL-MIX-001,Brushed brass,1,8,3160,Specified,2026-10-10,Basin mixer; match kitchen finish
+RES-1B-BA-SAN-002,RES-CRO-2026,1B,Bath,Sanitaryware,PRD-PER-WCS-001,White gloss,1,8,7840,Specified,2026-10-08,Wall-faced WC; concealed cistern
+RES-1B-BA-TAP-002,RES-CRO-2026,1B,Bath,Tapware,PRD-KAL-SHW-001,Brushed brass,1,8,3880,Specified,2026-10-10,Shower mixer in alcove
+RES-1B-BA-GLZ-001,RES-CRO-2026,1B,Bath,Glazing,PRD-MIR-SHW-001,Polished edges,1,8,11600,Specified,2026-10-12,Frameless 10mm toughened
+RES-1B-BA-TIL-001,RES-CRO-2026,1B,Bath,Tiles,PRD-EAR-TIL-001,Cream,8.5,68,9180,Specified,2026-10-08,Wall + floor; lappato finish (P3)
+RES-1B-BA-TIL-002,RES-CRO-2026,1B,Bath,Tiles,PRD-EAR-TIL-002,Cream,1.2,9.6,1392,Specified,2026-10-08,Shower floor only (P4 mosaic)
+RES-1B-BA-LGT-001,RES-CRO-2026,1B,Bath,Lighting,PRD-HAL-DWN-001,White trim only,2,16,1520,Specified,2026-10-10,IP44 zone rating per AS 3000
+RES-1B-BA-APP-001,RES-CRO-2026,1B,Bath,Appliances,PRD-NOR-EXH-001,White grille,1,8,1480,Specified,2026-10-10,Inline ducted; timer control
+RES-1B-BA-GLZ-002,RES-CRO-2026,1B,Bath,Glazing,PRD-MIR-BAT-001,Polished edges,1,8,2280,Specified,2026-10-12,Wall mirror above vanity
+RES-1B-BA-HDW-001,RES-CRO-2026,1B,Bath,Hardware,PRD-BRY-TWL-001,Brushed brass,1,8,1080,Specified,2026-10-15,Single towel rail
+RES-1B-BA-HDW-002,RES-CRO-2026,1B,Bath,Hardware,PRD-BRY-RBH-001,Brushed brass,2,16,672,Specified,2026-10-15,Robe hooks: 1 vanity side; 1 shower side
+RES-1B-BA-HDW-003,RES-CRO-2026,1B,Bath,Hardware,PRD-BRY-TRH-001,Brushed brass,1,8,680,Specified,2026-10-15,Toilet roll holder
+RES-1B-BA-HDW-004,RES-CRO-2026,1B,Bath,Hardware,PRD-BRY-CAB-001,Brushed brass,2,16,448,Specified,2026-10-08,Vanity drawer pulls
+RES-1B-BD-LGT-001,RES-CRO-2026,1B,Bed-1,Lighting,PRD-HAL-PND-001,Brushed brass,1,8,3880,Specified,2026-10-01,Bedside ceiling pendant
+RES-1B-BD-LGT-002,RES-CRO-2026,1B,Bed-1,Lighting,PRD-HAL-DWN-001,White trim only,2,16,1520,Specified,2026-10-01,Perimeter wash
+RES-1B-BD-JOI-001,RES-CRO-2026,1B,Bed-1,Joinery,PRD-WEX-WDR-001,Vic Ash natural,1,8,14800,Specified,2026-10-12,Built-in wardrobe 1200mm
+RES-1B-BD-WIN-001,RES-CRO-2026,1B,Bed-1,Window-treatment,PRD-LUM-BLN-001,Cream,3,24,4440,Specified,2026-11-01,Bedroom blockout
+RES-1B-BD-FLR-001,RES-CRO-2026,1B,Bed-1,Flooring,PRD-CAR-CAR-001,Oat,12,96,9120,Specified,2026-11-05,NZ wool loop pile
+RES-1B-AP-FIN-001,RES-CRO-2026,1B,Apartment,Finishes,PRD-PAI-PAI-001,Tinted Dulux Natural White,45,360,15120,Specified,2026-09-30,Walls and ceilings; matte finish
+RES-2B-EN-HDW-001,RES-CRO-2026,2B,Entry,Hardware,PRD-BRY-ENT-001,Brushed brass,1,16,6160,Specified,2026-10-20,Apartment entry door
+RES-2B-EN-HDW-002,RES-CRO-2026,2B,Entry,Hardware,PRD-BRY-INT-001,Brushed brass,5,80,11600,Specified,2026-10-20,Internal doors: ensuite; bath; bed-1; bed-2; store
+RES-2B-LR-LGT-001,RES-CRO-2026,2B,Living,Lighting,PRD-HAL-PND-001,Brushed brass,1,16,7760,Specified,2026-10-01,Above dining table
+RES-2B-LR-LGT-002,RES-CRO-2026,2B,Living,Lighting,PRD-HAL-DWN-001,White trim only,10,160,15200,Specified,2026-10-01,Living/Dining perimeter wash
+RES-2B-LR-WIN-001,RES-CRO-2026,2B,Living,Window-treatment,PRD-LUM-BLN-001,Cream,6,96,17760,Specified,2026-11-01,Living + balcony slider blockout
+RES-2B-LR-WIN-002,RES-CRO-2026,2B,Living,Window-treatment,PRD-LUM-DRA-001,Natural linen,6,96,23520,Specified,2026-11-01,Sheer drape over blockout
+RES-2B-LR-FLR-001,RES-CRO-2026,2B,Living,Flooring,PRD-MTR-FLR-001,Vic Ash natural,42,672,97440,Specified,2026-09-20,Living/Dining/Entry/Kitchen continuous
+RES-2B-KT-LGT-001,RES-CRO-2026,2B,Kitchen,Lighting,PRD-HAL-PND-002,Brushed brass,1,16,23200,Specified,2026-10-01,Linear pendant over kitchen island
+RES-2B-KT-JOI-001,RES-CRO-2026,2B,Kitchen,Joinery,PRD-WEX-KIT-002,Vic Ash natural,1,16,184000,Approved,2026-09-15,Type B layout with island per dwg A-302
+RES-2B-KT-STN-001,RES-CRO-2026,2B,Kitchen,Stone,PRD-STO-BEN-001,Calacatta white,4.8,76.8,49920,Specified,2026-09-25,Island + perimeter; waterfall to island ends
+RES-2B-KT-TIL-001,RES-CRO-2026,2B,Kitchen,Tiles,PRD-EAR-TIL-003,Sage gloss,3.5,56,4760,Specified,2026-10-05,Splashback behind bench and island
+RES-2B-KT-TAP-001,RES-CRO-2026,2B,Kitchen,Tapware,PRD-KAL-KIT-001,Brushed brass,1,16,8720,Tendered,2026-09-20,Gooseneck mixer
+RES-2B-KT-HDW-001,RES-CRO-2026,2B,Kitchen,Hardware,PRD-BRY-CAB-001,Brushed brass,12,192,5376,Specified,2026-09-15,Cabinet pull handles across kitchen joinery
+RES-2B-KT-APP-001,RES-CRO-2026,2B,Kitchen,Appliances,PRD-NOR-DSW-001,Integrated,1,16,23200,Specified,2026-10-15,Integrated dishwasher
+RES-2B-KT-APP-002,RES-CRO-2026,2B,Kitchen,Appliances,PRD-NOR-OVN-001,Stainless,1,16,29600,Specified,2026-10-15,Pyrolytic oven
+RES-2B-KT-APP-003,RES-CRO-2026,2B,Kitchen,Appliances,PRD-NOR-CKT-001,Black glass,1,16,26400,Specified,2026-10-15,Induction cooktop
+RES-2B-KT-APP-004,RES-CRO-2026,2B,Kitchen,Appliances,PRD-NOR-RHD-001,Stainless interior,1,16,20000,Specified,2026-10-15,Concealed undermount
+RES-2B-ES-JOI-001,RES-CRO-2026,2B,Ensuite,Joinery,PRD-WEX-VAN-001,Vic Ash natural,1,16,35200,Specified,2026-10-08,Master ensuite vanity
+RES-2B-ES-SAN-001,RES-CRO-2026,2B,Ensuite,Sanitaryware,PRD-PER-BAS-001,White gloss,1,16,6160,Specified,2026-10-08,Wall-hung basin
+RES-2B-ES-TAP-001,RES-CRO-2026,2B,Ensuite,Tapware,PRD-KAL-MIX-001,Brushed brass,1,16,6320,Specified,2026-10-10,Basin mixer
+RES-2B-ES-SAN-002,RES-CRO-2026,2B,Ensuite,Sanitaryware,PRD-PER-WCS-001,White gloss,1,16,15680,Specified,2026-10-08,Wall-faced WC
+RES-2B-ES-TAP-002,RES-CRO-2026,2B,Ensuite,Tapware,PRD-KAL-SHW-001,Brushed brass,1,16,7760,Specified,2026-10-10,Shower mixer
+RES-2B-ES-GLZ-001,RES-CRO-2026,2B,Ensuite,Glazing,PRD-MIR-SHW-001,Polished edges,1,16,23200,Specified,2026-10-12,Frameless shower screen
+RES-2B-ES-TIL-001,RES-CRO-2026,2B,Ensuite,Tiles,PRD-EAR-TIL-001,Cream,8,128,17280,Specified,2026-10-08,Wall + floor; lappato (P3)
+RES-2B-ES-TIL-002,RES-CRO-2026,2B,Ensuite,Tiles,PRD-EAR-TIL-002,Cream,1.2,19.2,2784,Specified,2026-10-08,Shower floor mosaic (P4)
+RES-2B-ES-LGT-001,RES-CRO-2026,2B,Ensuite,Lighting,PRD-HAL-DWN-001,White trim only,2,32,3040,Specified,2026-10-10,IP44 zone rating
+RES-2B-ES-APP-001,RES-CRO-2026,2B,Ensuite,Appliances,PRD-NOR-EXH-001,White grille,1,16,2960,Specified,2026-10-10,Inline ducted
+RES-2B-ES-GLZ-002,RES-CRO-2026,2B,Ensuite,Glazing,PRD-MIR-BAT-001,Polished edges,1,16,4560,Specified,2026-10-12,Wall mirror above vanity
+RES-2B-ES-HDW-001,RES-CRO-2026,2B,Ensuite,Hardware,PRD-BRY-TWL-001,Brushed brass,1,16,2160,Specified,2026-10-15,Towel rail
+RES-2B-ES-HDW-002,RES-CRO-2026,2B,Ensuite,Hardware,PRD-BRY-RBH-001,Brushed brass,2,32,1344,Specified,2026-10-15,Robe hooks
+RES-2B-ES-HDW-003,RES-CRO-2026,2B,Ensuite,Hardware,PRD-BRY-TRH-001,Brushed brass,1,16,1360,Specified,2026-10-15,Toilet roll holder
+RES-2B-ES-HDW-004,RES-CRO-2026,2B,Ensuite,Hardware,PRD-BRY-CAB-001,Brushed brass,2,32,896,Specified,2026-10-08,Vanity drawer pulls
+RES-2B-BA-JOI-001,RES-CRO-2026,2B,Bath,Joinery,PRD-WEX-VAN-001,Vic Ash natural,1,16,35200,Specified,2026-10-08,Main bathroom vanity
+RES-2B-BA-SAN-001,RES-CRO-2026,2B,Bath,Sanitaryware,PRD-PER-BAS-001,White gloss,1,16,6160,Specified,2026-10-08,Wall-hung basin
+RES-2B-BA-TAP-001,RES-CRO-2026,2B,Bath,Tapware,PRD-KAL-MIX-001,Brushed brass,1,16,6320,Specified,2026-10-10,Basin mixer
+RES-2B-BA-SAN-002,RES-CRO-2026,2B,Bath,Sanitaryware,PRD-PER-WCS-001,White gloss,1,16,15680,Specified,2026-10-08,Wall-faced WC
+RES-2B-BA-TAP-002,RES-CRO-2026,2B,Bath,Tapware,PRD-KAL-SHW-001,Brushed brass,1,16,7760,Specified,2026-10-10,Shower mixer
+RES-2B-BA-GLZ-001,RES-CRO-2026,2B,Bath,Glazing,PRD-MIR-SHW-001,Polished edges,1,16,23200,Specified,2026-10-12,Frameless shower screen
+RES-2B-BA-TIL-001,RES-CRO-2026,2B,Bath,Tiles,PRD-EAR-TIL-001,Cream,9,144,19440,Specified,2026-10-08,Wall + floor; lappato (P3)
+RES-2B-BA-TIL-002,RES-CRO-2026,2B,Bath,Tiles,PRD-EAR-TIL-002,Cream,1.2,19.2,2784,Specified,2026-10-08,Shower floor mosaic (P4)
+RES-2B-BA-LGT-001,RES-CRO-2026,2B,Bath,Lighting,PRD-HAL-DWN-001,White trim only,2,32,3040,Specified,2026-10-10,IP44 zone rating
+RES-2B-BA-APP-001,RES-CRO-2026,2B,Bath,Appliances,PRD-NOR-EXH-001,White grille,1,16,2960,Specified,2026-10-10,Inline ducted
+RES-2B-BA-GLZ-002,RES-CRO-2026,2B,Bath,Glazing,PRD-MIR-BAT-001,Polished edges,1,16,4560,Specified,2026-10-12,Wall mirror above vanity
+RES-2B-BA-HDW-001,RES-CRO-2026,2B,Bath,Hardware,PRD-BRY-TWL-001,Brushed brass,1,16,2160,Specified,2026-10-15,Towel rail
+RES-2B-BA-HDW-002,RES-CRO-2026,2B,Bath,Hardware,PRD-BRY-RBH-001,Brushed brass,2,32,1344,Specified,2026-10-15,Robe hooks
+RES-2B-BA-HDW-003,RES-CRO-2026,2B,Bath,Hardware,PRD-BRY-TRH-001,Brushed brass,1,16,1360,Specified,2026-10-15,Toilet roll holder
+RES-2B-BA-HDW-004,RES-CRO-2026,2B,Bath,Hardware,PRD-BRY-CAB-001,Brushed brass,2,32,896,Specified,2026-10-08,Vanity drawer pulls
+RES-2B-BD1-LGT-001,RES-CRO-2026,2B,Bed-1,Lighting,PRD-HAL-PND-001,Brushed brass,1,16,7760,Specified,2026-10-01,Master bedroom pendant
+RES-2B-BD1-LGT-002,RES-CRO-2026,2B,Bed-1,Lighting,PRD-HAL-DWN-001,White trim only,2,32,3040,Specified,2026-10-01,Master bedroom downlights
+RES-2B-BD1-JOI-001,RES-CRO-2026,2B,Bed-1,Joinery,PRD-WEX-WDR-001,Vic Ash natural,2,32,59200,Specified,2026-10-12,Master twin wardrobes
+RES-2B-BD1-WIN-001,RES-CRO-2026,2B,Bed-1,Window-treatment,PRD-LUM-BLN-001,Cream,4,64,11840,Specified,2026-11-01,Master blockout
+RES-2B-BD1-FLR-001,RES-CRO-2026,2B,Bed-1,Flooring,PRD-CAR-CAR-001,Oat,15,240,22800,Specified,2026-11-05,Master bedroom carpet
+RES-2B-BD2-LGT-001,RES-CRO-2026,2B,Bed-2,Lighting,PRD-HAL-PND-001,Brushed brass,1,16,7760,Specified,2026-10-01,Bed 2 pendant
+RES-2B-BD2-LGT-002,RES-CRO-2026,2B,Bed-2,Lighting,PRD-HAL-DWN-001,White trim only,2,32,3040,Specified,2026-10-01,Bed 2 downlights
+RES-2B-BD2-JOI-001,RES-CRO-2026,2B,Bed-2,Joinery,PRD-WEX-WDR-001,Vic Ash natural,1,16,29600,Specified,2026-10-12,Bed 2 wardrobe
+RES-2B-BD2-WIN-001,RES-CRO-2026,2B,Bed-2,Window-treatment,PRD-LUM-BLN-001,Cream,3,48,8880,Specified,2026-11-01,Bed 2 blockout
+RES-2B-BD2-FLR-001,RES-CRO-2026,2B,Bed-2,Flooring,PRD-CAR-CAR-001,Oat,11,176,16720,Specified,2026-11-05,Bed 2 carpet
+RES-2B-AP-FIN-001,RES-CRO-2026,2B,Apartment,Finishes,PRD-PAI-PAI-001,Tinted Dulux Natural White,75,1200,50400,Specified,2026-09-30,Walls and ceilings; matte finish
+RES-3B-EN-HDW-001,RES-CRO-2026,3B,Entry,Hardware,PRD-BRY-ENT-001,Brushed brass,1,6,2310,Specified,2026-10-20,Apartment entry door
+RES-3B-EN-HDW-002,RES-CRO-2026,3B,Entry,Hardware,PRD-BRY-INT-001,Brushed brass,7,42,6090,Specified,2026-10-20,Internal doors: 3 beds; ensuite; bath; powder; store
+RES-3B-LR-LGT-001,RES-CRO-2026,3B,Living,Lighting,PRD-HAL-PND-001,Brushed brass,2,12,5820,Specified,2026-10-01,Two pendants over extended dining
+RES-3B-LR-LGT-002,RES-CRO-2026,3B,Living,Lighting,PRD-HAL-DWN-001,White trim only,14,84,7980,Specified,2026-10-01,Larger living/dining wash
+RES-3B-LR-WIN-001,RES-CRO-2026,3B,Living,Window-treatment,PRD-LUM-BLN-001,Cream,8,48,8880,Specified,2026-11-01,Living + balcony slider blockout
+RES-3B-LR-WIN-002,RES-CRO-2026,3B,Living,Window-treatment,PRD-LUM-DRA-001,Natural linen,8,48,11760,Specified,2026-11-01,Sheer drape over blockout
+RES-3B-LR-FLR-001,RES-CRO-2026,3B,Living,Flooring,PRD-MTR-FLR-001,Vic Ash natural,60,360,52200,Specified,2026-09-20,Living/Dining/Entry/Kitchen continuous
+RES-3B-KT-LGT-001,RES-CRO-2026,3B,Kitchen,Lighting,PRD-HAL-PND-002,Brushed brass,2,12,17400,Specified,2026-10-01,Twin linear pendants over extended island
+RES-3B-KT-JOI-001,RES-CRO-2026,3B,Kitchen,Joinery,PRD-WEX-KIT-003,Vic Ash natural,1,6,87000,Approved,2026-08-30,Type C premium with butler's pantry per dwg A-303
+RES-3B-KT-STN-001,RES-CRO-2026,3B,Kitchen,Stone,PRD-STO-BEN-002,Calacatta natural,7,42,60900,Specified,2026-08-25,Book-matched natural marble — 3B premium upgrade
+RES-3B-KT-TIL-001,RES-CRO-2026,3B,Kitchen,Tiles,PRD-EAR-TIL-003,Sage gloss,4,24,2040,Specified,2026-10-05,Splashback behind bench and island
+RES-3B-KT-TAP-001,RES-CRO-2026,3B,Kitchen,Tapware,PRD-KAL-KIT-001,Brushed brass,1,6,3270,Tendered,2026-09-20,Gooseneck mixer
+RES-3B-KT-HDW-001,RES-CRO-2026,3B,Kitchen,Hardware,PRD-BRY-CAB-001,Brushed brass,16,96,2688,Specified,2026-09-15,Cabinet pull handles incl. butler's pantry
+RES-3B-KT-APP-001,RES-CRO-2026,3B,Kitchen,Appliances,PRD-NOR-DSW-001,Integrated,1,6,8700,Specified,2026-10-15,Integrated dishwasher
+RES-3B-KT-APP-002,RES-CRO-2026,3B,Kitchen,Appliances,PRD-NOR-OVN-001,Stainless,1,6,11100,Specified,2026-10-15,Pyrolytic oven
+RES-3B-KT-APP-003,RES-CRO-2026,3B,Kitchen,Appliances,PRD-NOR-CKT-001,Black glass,1,6,9900,Specified,2026-10-15,Induction cooktop
+RES-3B-KT-APP-004,RES-CRO-2026,3B,Kitchen,Appliances,PRD-NOR-RHD-001,Stainless interior,1,6,7500,Specified,2026-10-15,Concealed undermount
+RES-3B-ES-JOI-001,RES-CRO-2026,3B,Ensuite,Joinery,PRD-WEX-VAN-001,Vic Ash natural,2,12,26400,Specified,2026-10-08,Master twin vanity setup (his/hers)
+RES-3B-ES-SAN-001,RES-CRO-2026,3B,Ensuite,Sanitaryware,PRD-PER-BAS-001,White gloss,2,12,4620,Specified,2026-10-08,Twin basins
+RES-3B-ES-TAP-001,RES-CRO-2026,3B,Ensuite,Tapware,PRD-KAL-MIX-001,Brushed brass,2,12,4740,Specified,2026-10-10,Twin basin mixers
+RES-3B-ES-SAN-002,RES-CRO-2026,3B,Ensuite,Sanitaryware,PRD-PER-WCS-001,White gloss,1,6,5880,Specified,2026-10-08,Wall-faced WC
+RES-3B-ES-SAN-003,RES-CRO-2026,3B,Ensuite,Sanitaryware,PRD-PER-BAT-001,Matte white,1,6,23100,Specified,2026-09-15,Freestanding stone composite bath — 3B premium
+RES-3B-ES-TAP-002,RES-CRO-2026,3B,Ensuite,Tapware,PRD-KAL-SHW-001,Brushed brass,1,6,2910,Specified,2026-10-10,Shower mixer (separate shower alcove)
+RES-3B-ES-TAP-003,RES-CRO-2026,3B,Ensuite,Tapware,PRD-KAL-BSP-001,Brushed brass,1,6,1770,Specified,2026-10-10,Wall bath spout for freestanding bath
+RES-3B-ES-GLZ-001,RES-CRO-2026,3B,Ensuite,Glazing,PRD-MIR-SHW-001,Polished edges,1,6,8700,Specified,2026-10-12,Frameless shower screen
+RES-3B-ES-TIL-001,RES-CRO-2026,3B,Ensuite,Tiles,PRD-EAR-TIL-001,Cream,12,72,9720,Specified,2026-10-08,Wall + floor; lappato (P3)
+RES-3B-ES-TIL-002,RES-CRO-2026,3B,Ensuite,Tiles,PRD-EAR-TIL-002,Cream,1.2,7.2,1044,Specified,2026-10-08,Shower floor mosaic (P4)
+RES-3B-ES-LGT-001,RES-CRO-2026,3B,Ensuite,Lighting,PRD-HAL-DWN-001,White trim only,4,24,2280,Specified,2026-10-10,IP44 zone rating; expanded room
+RES-3B-ES-APP-001,RES-CRO-2026,3B,Ensuite,Appliances,PRD-NOR-EXH-001,White grille,1,6,1110,Specified,2026-10-10,Inline ducted
+RES-3B-ES-GLZ-002,RES-CRO-2026,3B,Ensuite,Glazing,PRD-MIR-BAT-001,Polished edges,2,12,3420,Specified,2026-10-12,Twin wall mirrors above vanities
+RES-3B-ES-HDW-001,RES-CRO-2026,3B,Ensuite,Hardware,PRD-BRY-TWL-001,Brushed brass,2,12,1620,Specified,2026-10-15,Twin towel rails
+RES-3B-ES-HDW-002,RES-CRO-2026,3B,Ensuite,Hardware,PRD-BRY-RBH-001,Brushed brass,2,12,504,Specified,2026-10-15,Robe hooks
+RES-3B-ES-HDW-003,RES-CRO-2026,3B,Ensuite,Hardware,PRD-BRY-TRH-001,Brushed brass,1,6,510,Specified,2026-10-15,Toilet roll holder
+RES-3B-ES-HDW-004,RES-CRO-2026,3B,Ensuite,Hardware,PRD-BRY-CAB-001,Brushed brass,4,24,672,Specified,2026-10-08,Twin vanity drawer pulls
+RES-3B-BA-JOI-001,RES-CRO-2026,3B,Bath,Joinery,PRD-WEX-VAN-001,Vic Ash natural,1,6,13200,Specified,2026-10-08,Main bathroom vanity
+RES-3B-BA-SAN-001,RES-CRO-2026,3B,Bath,Sanitaryware,PRD-PER-BAS-001,White gloss,1,6,2310,Specified,2026-10-08,Wall-hung basin
+RES-3B-BA-TAP-001,RES-CRO-2026,3B,Bath,Tapware,PRD-KAL-MIX-001,Brushed brass,1,6,2370,Specified,2026-10-10,Basin mixer
+RES-3B-BA-SAN-002,RES-CRO-2026,3B,Bath,Sanitaryware,PRD-PER-WCS-001,White gloss,1,6,5880,Specified,2026-10-08,Wall-faced WC
+RES-3B-BA-TAP-002,RES-CRO-2026,3B,Bath,Tapware,PRD-KAL-SHW-001,Brushed brass,1,6,2910,Specified,2026-10-10,Shower mixer
+RES-3B-BA-GLZ-001,RES-CRO-2026,3B,Bath,Glazing,PRD-MIR-SHW-001,Polished edges,1,6,8700,Specified,2026-10-12,Frameless shower screen
+RES-3B-BA-TIL-001,RES-CRO-2026,3B,Bath,Tiles,PRD-EAR-TIL-001,Cream,9,54,7290,Specified,2026-10-08,Wall + floor; lappato (P3)
+RES-3B-BA-TIL-002,RES-CRO-2026,3B,Bath,Tiles,PRD-EAR-TIL-002,Cream,1.2,7.2,1044,Specified,2026-10-08,Shower floor mosaic (P4)
+RES-3B-BA-LGT-001,RES-CRO-2026,3B,Bath,Lighting,PRD-HAL-DWN-001,White trim only,2,12,1140,Specified,2026-10-10,IP44 zone rating
+RES-3B-BA-APP-001,RES-CRO-2026,3B,Bath,Appliances,PRD-NOR-EXH-001,White grille,1,6,1110,Specified,2026-10-10,Inline ducted
+RES-3B-BA-GLZ-002,RES-CRO-2026,3B,Bath,Glazing,PRD-MIR-BAT-001,Polished edges,1,6,1710,Specified,2026-10-12,Wall mirror above vanity
+RES-3B-BA-HDW-001,RES-CRO-2026,3B,Bath,Hardware,PRD-BRY-TWL-001,Brushed brass,1,6,810,Specified,2026-10-15,Towel rail
+RES-3B-BA-HDW-002,RES-CRO-2026,3B,Bath,Hardware,PRD-BRY-RBH-001,Brushed brass,2,12,504,Specified,2026-10-15,Robe hooks
+RES-3B-BA-HDW-003,RES-CRO-2026,3B,Bath,Hardware,PRD-BRY-TRH-001,Brushed brass,1,6,510,Specified,2026-10-15,Toilet roll holder
+RES-3B-BA-HDW-004,RES-CRO-2026,3B,Bath,Hardware,PRD-BRY-CAB-001,Brushed brass,2,12,336,Specified,2026-10-08,Vanity drawer pulls
+RES-3B-PW-SAN-001,RES-CRO-2026,3B,Powder,Sanitaryware,PRD-PER-BAS-001,White gloss,1,6,2310,Specified,2026-10-08,Powder room wall-hung basin
+RES-3B-PW-TAP-001,RES-CRO-2026,3B,Powder,Tapware,PRD-KAL-MIX-001,Brushed brass,1,6,2370,Specified,2026-10-10,Powder room basin mixer
+RES-3B-PW-SAN-002,RES-CRO-2026,3B,Powder,Sanitaryware,PRD-PER-WCS-001,White gloss,1,6,5880,Specified,2026-10-08,Powder room WC
+RES-3B-PW-GLZ-001,RES-CRO-2026,3B,Powder,Glazing,PRD-MIR-BAT-001,Polished edges,1,6,1710,Specified,2026-10-12,Powder room mirror
+RES-3B-PW-HDW-001,RES-CRO-2026,3B,Powder,Hardware,PRD-BRY-TRH-001,Brushed brass,1,6,510,Specified,2026-10-15,Powder room TRH
+RES-3B-BD1-LGT-001,RES-CRO-2026,3B,Bed-1,Lighting,PRD-HAL-PND-001,Brushed brass,1,6,2910,Specified,2026-10-01,Master bedroom pendant
+RES-3B-BD1-LGT-002,RES-CRO-2026,3B,Bed-1,Lighting,PRD-HAL-DWN-001,White trim only,4,24,2280,Specified,2026-10-01,Master bedroom downlights; expanded room
+RES-3B-BD1-JOI-001,RES-CRO-2026,3B,Bed-1,Joinery,PRD-WEX-WDR-001,Vic Ash natural,2,12,22200,Specified,2026-10-12,Master walk-in wardrobe (twin units)
+RES-3B-BD1-WIN-001,RES-CRO-2026,3B,Bed-1,Window-treatment,PRD-LUM-BLN-001,Cream,5,30,5550,Specified,2026-11-01,Master blockout
+RES-3B-BD1-FLR-001,RES-CRO-2026,3B,Bed-1,Flooring,PRD-CAR-CAR-001,Oat,18,108,10260,Specified,2026-11-05,Master carpet; expanded room
+RES-3B-BD2-LGT-001,RES-CRO-2026,3B,Bed-2,Lighting,PRD-HAL-PND-001,Brushed brass,1,6,2910,Specified,2026-10-01,Bed 2 pendant
+RES-3B-BD2-LGT-002,RES-CRO-2026,3B,Bed-2,Lighting,PRD-HAL-DWN-001,White trim only,2,12,1140,Specified,2026-10-01,Bed 2 downlights
+RES-3B-BD2-JOI-001,RES-CRO-2026,3B,Bed-2,Joinery,PRD-WEX-WDR-001,Vic Ash natural,1,6,11100,Specified,2026-10-12,Bed 2 wardrobe
+RES-3B-BD2-WIN-001,RES-CRO-2026,3B,Bed-2,Window-treatment,PRD-LUM-BLN-001,Cream,3,18,3330,Specified,2026-11-01,Bed 2 blockout
+RES-3B-BD2-FLR-001,RES-CRO-2026,3B,Bed-2,Flooring,PRD-CAR-CAR-001,Oat,12,72,6840,Specified,2026-11-05,Bed 2 carpet
+RES-3B-BD3-LGT-001,RES-CRO-2026,3B,Bed-3,Lighting,PRD-HAL-PND-001,Brushed brass,1,6,2910,Specified,2026-10-01,Bed 3 pendant
+RES-3B-BD3-LGT-002,RES-CRO-2026,3B,Bed-3,Lighting,PRD-HAL-DWN-001,White trim only,2,12,1140,Specified,2026-10-01,Bed 3 downlights
+RES-3B-BD3-JOI-001,RES-CRO-2026,3B,Bed-3,Joinery,PRD-WEX-WDR-001,Vic Ash natural,1,6,11100,Specified,2026-10-12,Bed 3 wardrobe
+RES-3B-BD3-WIN-001,RES-CRO-2026,3B,Bed-3,Window-treatment,PRD-LUM-BLN-001,Cream,3,18,3330,Specified,2026-11-01,Bed 3 blockout
+RES-3B-BD3-FLR-001,RES-CRO-2026,3B,Bed-3,Flooring,PRD-CAR-CAR-001,Oat,11,66,6270,Specified,2026-11-05,Bed 3 carpet
+RES-3B-AP-FIN-001,RES-CRO-2026,3B,Apartment,Finishes,PRD-PAI-PAI-001,Tinted Dulux Natural White,110,660,27720,Specified,2026-09-30,Walls and ceilings; matte finish
+RES-CO-LB-LGT-001,RES-CRO-2026,Common,Lobby,Lighting,PRD-HAL-PND-001,Brushed brass,3,3,1455,Specified,2026-08-20,Ground-floor lobby feature cluster
+RES-CO-LB-FLR-001,RES-CRO-2026,Common,Lobby,Tiles,PRD-EAR-TIL-001,Storm grey,18,18,2430,Specified,2026-08-15,Ground-floor lobby; wet-area-rated entry zone
+RES-CO-LB-LGT-002,RES-CRO-2026,Common,Lobby,Lighting,PRD-HAL-DWN-001,White trim only,12,12,1140,Specified,2026-08-20,Lift lobby downlights — both upper floors
+RES-CO-LB-HDW-001,RES-CRO-2026,Common,Lobby,Hardware,PRD-BRY-ENT-001,Brushed brass,2,2,770,Specified,2026-10-20,Lobby entry doors (street + secure)
+RES-CO-LB-GLZ-001,RES-CRO-2026,Common,Lobby,Glazing,PRD-MIR-BAT-001,Polished edges,1,1,285,Specified,2026-10-12,Lobby feature mirror (full-height)
+RES-CO-CO-LGT-001,RES-CRO-2026,Common,Corridor,Lighting,PRD-HAL-DWN-001,White trim only,24,24,2280,Specified,2026-08-25,All corridor downlights all floors
+RES-CO-CO-FLR-001,RES-CRO-2026,Common,Corridor,Flooring,PRD-CAR-CAR-001,Storm,180,180,17100,Specified,2026-11-05,Corridor commercial-grade wool carpet
+RES-CO-MR-JOI-001,RES-CRO-2026,Common,Mailroom,Joinery,PRD-WEX-KIT-001,Vic Ash natural,1,1,8500,Specified,2026-09-15,Custom mailroom joinery (uses Type A allowance — confirm scope)
+RES-CO-LB-FIN-001,RES-CRO-2026,Common,Lobby,Finishes,PRD-PAI-PAI-001,Tinted Dulux Natural White,60,60,2520,Specified,2026-08-30,Lobby + lift lobbies + corridors

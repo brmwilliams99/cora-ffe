@@ -1,0 +1,38 @@
+project_id: COM-CRL-2026
+name: Cremorne Lane
+type: Commercial workplace fit-out — creative agency
+client: Brightside Creative (fictional tenant)
+location:
+  address: 14 Cremorne Street
+  suburb: Cremorne
+  city: Melbourne
+  state: VIC
+  postcode: 3121
+  country: AU
+ncc_classification: Class 5
+area_m2_total: 800
+area_breakdown:
+  open_office: 480
+  meeting_rooms: 80
+  breakout_kitchen: 60
+  reception: 40
+  amenities: 80
+  circulation: 60
+headcount: 60
+schedule:
+  practical_completion: 2026-07-30
+  ffe_install_start: 2026-06-15
+  ffe_install_end: 2026-07-20
+targets:
+  embodied_carbon_kgco2e_per_m2: 500
+  cost_basis: materials_trade_price
+  budget_aud_materials: 520000
+  contingency_aud_materials: 60000
+team:
+  architect: Studio Albers (fictional)
+  builder: Fenton Construction (fictional)
+notes: |
+  Existing warehouse conversion. Exposed brick retained; new fit-out for creative
+  agency. 4 meeting rooms (6-pax each), open plan workspace for 60, breakout
+  kitchen, casual collaboration zone. Acoustic treatment critical due to open
+  warehouse volume. Tenancy lease — base-build services in place, fit-out only.

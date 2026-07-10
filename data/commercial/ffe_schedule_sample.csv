@@ -1,0 +1,29 @@
+item_id,project_id,unit_type,room,category,product_id,finish_specified,qty_per_unit,total_qty,total_cost_aud_materials,status,install_date_required,notes
+COM-OF-OF-FUR-001,COM-CRL-2026,Open-office,Office,Furniture,PRD-WRK-WST-001,Vic Ash laminate,60,60,111000,Specified,2026-07-01,Sit-stand workstations
+COM-OF-OF-FUR-002,COM-CRL-2026,Open-office,Office,Furniture,PRD-WRK-TCH-001,Charcoal mesh,60,60,47700,Specified,2026-07-01,Ergonomic task chairs
+COM-OF-OF-LGT-001,COM-CRL-2026,Open-office,Office,Lighting,PRD-HAL-DWN-001,White trim only,80,80,7600,Specified,2026-06-20,General office downlights
+COM-OF-OF-FLR-001,COM-CRL-2026,Open-office,Office,Flooring,PRD-CAR-CAR-001,Storm,480,480,45600,Specified,2026-06-25,Carpet — workstation zones
+COM-OF-OF-FIN-001,COM-CRL-2026,Open-office,Office,Finishes,PRD-PAI-PAI-001,Tinted Dulux Lexicon Quarter,80,80,3360,Specified,2026-06-15,Walls and ceilings (excluding exposed brick)
+COM-OF-OF-AKO-001,COM-CRL-2026,Open-office,Office,Acoustic,PRD-AKO-BAF-001,Black stained,60,60,8100,Specified,2026-06-30,Linear baffles to manage warehouse-volume acoustics
+COM-MR-MR-JOI-001,COM-CRL-2026,Meeting,Meeting,Joinery,PRD-WEX-VAN-001,Vic Ash natural,4,4,8800,Specified,2026-06-20,Meeting room credenzas (vanity allowance — confirm scope)
+COM-MR-MR-FUR-001,COM-CRL-2026,Meeting,Meeting,Furniture,PRD-WRK-TCH-001,Charcoal mesh,6,24,19080,Specified,2026-07-01,Meeting room chairs (6 per room × 4)
+COM-MR-MR-LGT-001,COM-CRL-2026,Meeting,Meeting,Lighting,PRD-HAL-PND-002,Brushed brass,1,4,5800,Specified,2026-06-20,Linear pendants over meeting tables
+COM-MR-MR-WIN-001,COM-CRL-2026,Meeting,Meeting,Window-treatment,PRD-LUM-DRA-001,Natural linen,4,16,3920,Specified,2026-07-05,Sheer drapes to glazed meeting walls
+COM-MR-MR-HDW-001,COM-CRL-2026,Meeting,Meeting,Hardware,PRD-BRY-INT-001,Brushed brass,1,4,580,Specified,2026-07-10,Meeting room door handles
+COM-MR-MR-AKO-001,COM-CRL-2026,Meeting,Meeting,Acoustic,PRD-AKO-PNL-001,Stone grey,4,16,4560,Specified,2026-07-05,Acoustic wall panels (4 per room for speech privacy)
+COM-BR-KT-JOI-001,COM-CRL-2026,Breakout,Kitchen,Joinery,PRD-WEX-KIT-001,Vic Ash natural,1,1,8500,Specified,2026-06-15,Breakout kitchen joinery
+COM-BR-KT-STN-001,COM-CRL-2026,Breakout,Kitchen,Stone,PRD-STO-BEN-001,Calacatta white,4,4,2600,Specified,2026-06-25,Breakout benchtop
+COM-BR-KT-TAP-001,COM-CRL-2026,Breakout,Kitchen,Tapware,PRD-KAL-KIT-001,Brushed brass,1,1,545,Specified,2026-07-01,Breakout sink mixer
+COM-BR-KT-TIL-001,COM-CRL-2026,Breakout,Kitchen,Tiles,PRD-EAR-TIL-003,Sage gloss,3,3,255,Specified,2026-07-05,Breakout splashback
+COM-BR-KT-APP-001,COM-CRL-2026,Breakout,Kitchen,Appliances,PRD-NOR-DSW-001,Stainless,1,1,1450,Specified,2026-07-10,Breakout dishwasher
+COM-BR-KT-APP-002,COM-CRL-2026,Breakout,Kitchen,Appliances,PRD-NOR-RHD-001,Stainless interior,1,1,1250,Specified,2026-07-10,Breakout rangehood
+COM-RE-RE-JOI-001,COM-CRL-2026,Reception,Reception,Joinery,PRD-WEX-KIT-001,Vic Ash natural,1,1,8500,Specified,2026-06-15,Custom reception desk (Type A allowance — confirm scope)
+COM-RE-RE-LGT-001,COM-CRL-2026,Reception,Reception,Lighting,PRD-HAL-PND-001,Brushed brass,3,3,1455,Specified,2026-06-20,Reception pendant cluster
+COM-RE-RE-FUR-001,COM-CRL-2026,Reception,Reception,Furniture,PRD-FUR-SOF-001,Oatmeal linen,2,2,6900,Specified,2026-07-10,Reception lounge sofas
+COM-AM-TL-SAN-001,COM-CRL-2026,Amenities,Toilet,Sanitaryware,PRD-PER-WCS-001,White gloss,2,2,1960,Specified,2026-07-10,Standard WCs
+COM-AM-TL-SAN-002,COM-CRL-2026,Amenities,Toilet,Sanitaryware,PRD-PER-WCS-002,White gloss,1,1,1480,Specified,2026-07-10,Accessible WC
+COM-AM-TL-SAN-003,COM-CRL-2026,Amenities,Toilet,Sanitaryware,PRD-PER-BAS-001,White gloss,3,3,1155,Specified,2026-07-10,Wall-hung basins
+COM-AM-TL-TAP-001,COM-CRL-2026,Amenities,Toilet,Tapware,PRD-KAL-MIX-001,Brushed brass,3,3,1185,Specified,2026-07-12,Basin mixers
+COM-AM-TL-TIL-001,COM-CRL-2026,Amenities,Toilet,Tiles,PRD-EAR-TIL-001,Storm grey,18,18,2430,Specified,2026-07-05,Bathroom floor and wall (P3)
+COM-AM-TL-LGT-001,COM-CRL-2026,Amenities,Toilet,Lighting,PRD-HAL-DWN-001,White trim only,4,4,380,Specified,2026-07-08,Bathroom downlights (IP44)
+COM-AM-TL-APP-001,COM-CRL-2026,Amenities,Toilet,Appliances,PRD-NOR-EXH-001,White grille,2,2,370,Specified,2026-07-08,Bathroom exhaust fans

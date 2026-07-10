@@ -1,0 +1,25 @@
+item_id,project_id,unit_type,room,category,product_id,finish_specified,qty_per_unit,total_qty,total_cost_aud_materials,status,install_date_required,notes
+HOS-FH-BR-JOI-001,HOS-EOR-2026,FOH,Bar,Joinery,PRD-WEX-BAR-001,Vic Ash natural,1,1,32000,Approved,2026-07-15,Custom commercial bar joinery 8m long
+HOS-FH-BR-STN-001,HOS-EOR-2026,FOH,Bar,Stone,PRD-STO-BEN-001,Calacatta white,5,5,3250,Specified,2026-07-20,Bar top with waterfall ends
+HOS-FH-BR-TIL-001,HOS-EOR-2026,FOH,Bar,Tiles,PRD-EAR-TIL-003,Bone matte,4,4,340,Specified,2026-07-25,Bar back splashback
+HOS-FH-BR-TAP-001,HOS-EOR-2026,FOH,Bar,Tapware,PRD-KAL-MIX-001,Brushed brass,1,1,395,Specified,2026-08-01,Bar handwash mixer
+HOS-FH-BR-LGT-001,HOS-EOR-2026,FOH,Bar,Lighting,PRD-HAL-PND-001,Brushed brass,6,6,2910,Specified,2026-08-05,Pendant cluster over bar (alternating heights)
+HOS-FH-BR-HDW-001,HOS-EOR-2026,FOH,Bar,Hardware,PRD-BRY-CAB-001,Brushed brass,12,12,336,Specified,2026-07-20,Bar cabinet pulls
+HOS-FH-DN-FUR-001,HOS-EOR-2026,FOH,Dining,Furniture,PRD-FUR-BAN-001,Oatmeal linen,14,14,20300,Specified,2026-08-10,Banquette along south wall (loose dining chairs separate tender)
+HOS-FH-DN-AKO-001,HOS-EOR-2026,FOH,Dining,Acoustic,PRD-AKO-BAF-001,Oak natural,24,24,3240,Specified,2026-07-30,Linear baffles over dining (heritage ceiling retained)
+HOS-FH-DN-LGT-001,HOS-EOR-2026,FOH,Dining,Lighting,PRD-HAL-PND-001,Brushed brass,8,8,3880,Specified,2026-08-05,Pendants over dining tables
+HOS-FH-DN-LGT-002,HOS-EOR-2026,FOH,Dining,Lighting,PRD-HAL-DWN-001,White trim only,24,24,2280,Specified,2026-08-05,Perimeter wash (excluding heritage ceiling zone)
+HOS-FH-DN-WIN-001,HOS-EOR-2026,FOH,Dining,Window-treatment,PRD-LUM-DRA-001,Natural linen,16,16,3920,Specified,2026-08-15,Window sheer drape to street
+HOS-FH-DN-FIN-001,HOS-EOR-2026,FOH,Dining,Finishes,PRD-PAI-PAI-001,Tinted Dulux Whisper White,40,40,1680,Specified,2026-08-01,Walls and ceiling (excluding heritage retained)
+HOS-BH-KT-APP-001,HOS-EOR-2026,BOH,Kitchen,Appliances,PRD-NOR-DSW-001,Stainless,1,1,1450,Specified,2026-08-10,Glasswasher for bar service
+HOS-BH-KT-APP-002,HOS-EOR-2026,BOH,Kitchen,Appliances,PRD-NOR-RHD-001,Stainless interior,2,2,2500,Specified,2026-08-10,Commercial extraction (heavy-duty — verify scope with chef)
+HOS-BH-KT-TIL-001,HOS-EOR-2026,BOH,Kitchen,Tiles,PRD-EAR-PVR-001,Storm grey,40,40,7400,Specified,2026-08-01,Commercial kitchen floor (P5 external-grade for wet/grease)
+HOS-AM-TL-SAN-001,HOS-EOR-2026,Amenities,Toilet,Sanitaryware,PRD-PER-WCS-002,White gloss,1,1,1480,Specified,2026-08-15,Accessible WC (DDA Premises Standards apply to hospitality)
+HOS-AM-TL-SAN-002,HOS-EOR-2026,Amenities,Toilet,Sanitaryware,PRD-PER-WCS-001,White gloss,1,1,980,Specified,2026-08-15,Standard WC
+HOS-AM-TL-SAN-003,HOS-EOR-2026,Amenities,Toilet,Sanitaryware,PRD-PER-BAS-001,White gloss,2,2,770,Specified,2026-08-15,Wall-hung basins (both cubicles)
+HOS-AM-TL-TAP-001,HOS-EOR-2026,Amenities,Toilet,Tapware,PRD-KAL-MIX-001,Brushed brass,2,2,790,Specified,2026-08-18,Basin mixers
+HOS-AM-TL-GLZ-001,HOS-EOR-2026,Amenities,Toilet,Glazing,PRD-MIR-BAT-001,Polished edges,2,2,570,Specified,2026-08-20,Wall mirrors
+HOS-AM-TL-TIL-001,HOS-EOR-2026,Amenities,Toilet,Tiles,PRD-EAR-TIL-001,Storm grey,12,12,1620,Specified,2026-08-12,Floor and wall (P3)
+HOS-AM-TL-LGT-001,HOS-EOR-2026,Amenities,Toilet,Lighting,PRD-HAL-DWN-001,White trim only,4,4,380,Specified,2026-08-15,Bathroom downlights (IP44)
+HOS-AM-TL-APP-001,HOS-EOR-2026,Amenities,Toilet,Appliances,PRD-NOR-EXH-001,White grille,2,2,370,Specified,2026-08-15,Exhaust fans
+HOS-FH-EN-HDW-001,HOS-EOR-2026,FOH,Entry,Hardware,PRD-BRY-ENT-001,Brushed brass,1,1,385,Specified,2026-08-15,Entry door

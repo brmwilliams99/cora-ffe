@@ -1,0 +1,26 @@
+item_id,project_id,unit_type,room,category,product_id,finish_specified,qty_per_unit,total_qty,total_cost_aud_materials,status,install_date_required,notes
+HCL-CR-CR-SAN-001,HCL-CFP-2026,Consult,Consult,Sanitaryware,PRD-PER-BAS-002,White gloss,1,6,2520,Specified,2026-09-20,Clinical hand basins (one per consult room)
+HCL-CR-CR-TAP-001,HCL-CFP-2026,Consult,Consult,Tapware,PRD-KAL-MIX-001,Chrome,1,6,2370,Specified,2026-09-25,Lever-handle hands-free-compatible mixers (clinical)
+HCL-CR-CR-LGT-001,HCL-CFP-2026,Consult,Consult,Lighting,PRD-HAL-EXM-001,White,1,6,11100,Specified,2026-09-30,Examination overhead lights
+HCL-CR-CR-LGT-002,HCL-CFP-2026,Consult,Consult,Lighting,PRD-HAL-DWN-001,White trim only,4,24,2280,Specified,2026-09-30,General downlights per consult room
+HCL-CR-CR-JOI-001,HCL-CFP-2026,Consult,Consult,Joinery,PRD-WEX-VAN-001,Vic Ash natural,1,6,13200,Specified,2026-09-20,Consult room joinery (storage + basin enclosure)
+HCL-CR-CR-FUR-001,HCL-CFP-2026,Consult,Consult,Furniture,PRD-WRK-TCH-001,Charcoal mesh,2,12,9540,Specified,2026-10-05,Clinician + patient chairs
+HCL-CR-CR-HDW-001,HCL-CFP-2026,Consult,Consult,Hardware,PRD-BRY-INT-001,Brushed brass,1,6,870,Specified,2026-10-10,Lever-handle door (AS 1428)
+HCL-CR-CR-AKO-001,HCL-CFP-2026,Consult,Consult,Acoustic,PRD-AKO-PNL-001,Stone grey,2,12,3420,Specified,2026-10-05,Acoustic panels for speech privacy between consults
+HCL-CO-CL-FLR-001,HCL-CFP-2026,Common,Clinic,Flooring,PRD-FLX-VIN-001,Bone,180,180,24300,Specified,2026-09-15,Antimicrobial vinyl throughout clinical zones
+HCL-WT-WT-FUR-001,HCL-CFP-2026,Common,Waiting,Furniture,PRD-WRK-TCH-001,Charcoal mesh,24,24,19080,Specified,2026-10-05,Waiting room chairs
+HCL-WT-WT-LGT-001,HCL-CFP-2026,Common,Waiting,Lighting,PRD-HAL-PND-001,Brushed brass,3,3,1455,Specified,2026-09-30,Waiting room pendant cluster
+HCL-RE-RE-JOI-001,HCL-CFP-2026,Common,Reception,Joinery,PRD-WEX-KIT-001,Vic Ash natural,1,1,8500,Specified,2026-09-20,Custom reception desk (Type A allowance — confirm scope)
+HCL-RE-RE-STN-001,HCL-CFP-2026,Common,Reception,Stone,PRD-STO-BEN-001,Calacatta white,3,3,1950,Specified,2026-09-25,Reception desk top
+HCL-AM-AC-SAN-001,HCL-CFP-2026,Common,Toilet,Sanitaryware,PRD-PER-WCS-002,White gloss,1,1,1480,Specified,2026-10-05,Accessible WC with grab rails
+HCL-AM-AC-SAN-002,HCL-CFP-2026,Common,Toilet,Sanitaryware,PRD-PER-BAS-001,White gloss,1,1,385,Specified,2026-10-05,Accessible basin (AS 1428 mounting height)
+HCL-AM-AC-TAP-001,HCL-CFP-2026,Common,Toilet,Tapware,PRD-KAL-MIX-001,Chrome,1,1,395,Specified,2026-10-08,Accessible basin mixer (lever)
+HCL-AM-AC-HDW-001,HCL-CFP-2026,Common,Toilet,Hardware,PRD-BRY-TWL-001,Chrome,2,2,270,Specified,2026-10-12,Grab rails (specified via towel rail product; confirm fixing rating per AS 1428.1)
+HCL-AM-ST-SAN-001,HCL-CFP-2026,Common,Toilet,Sanitaryware,PRD-PER-WCS-001,White gloss,1,1,980,Specified,2026-10-05,Staff WC
+HCL-AM-ST-SAN-002,HCL-CFP-2026,Common,Toilet,Sanitaryware,PRD-PER-BAS-001,White gloss,1,1,385,Specified,2026-10-05,Staff basin
+HCL-AM-ST-TAP-001,HCL-CFP-2026,Common,Toilet,Tapware,PRD-KAL-MIX-001,Chrome,1,1,395,Specified,2026-10-08,Staff basin mixer
+HCL-AM-AL-LGT-001,HCL-CFP-2026,Common,Toilet,Lighting,PRD-HAL-DWN-001,White trim only,4,4,380,Specified,2026-10-10,Bathroom downlights (IP44 wet-area zones)
+HCL-AM-AL-APP-001,HCL-CFP-2026,Common,Toilet,Appliances,PRD-NOR-EXH-001,White grille,2,2,370,Specified,2026-10-10,Both bathroom exhaust fans
+HCL-AM-AL-GLZ-001,HCL-CFP-2026,Common,Toilet,Glazing,PRD-MIR-BAT-001,Polished edges,2,2,570,Specified,2026-10-12,Wall mirrors
+HCL-CL-CL-FIN-001,HCL-CFP-2026,Common,Clinic,Finishes,PRD-PAI-PAI-001,Tinted Dulux Vivid White,90,90,3780,Specified,2026-09-25,Walls clinical zones; low-VOC mandatory for indoor air
+HCL-CO-EN-HDW-001,HCL-CFP-2026,Common,Entry,Hardware,PRD-BRY-ENT-001,Brushed brass,1,1,385,Specified,2026-10-15,Public entry door

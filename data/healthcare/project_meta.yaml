@@ -1,0 +1,38 @@
+project_id: HCL-CFP-2026
+name: Carlton North Family Practice
+type: Healthcare fit-out — GP clinic
+client: Carlton North Medical Group (fictional)
+location:
+  address: 36 Rathdowne Street
+  suburb: Carlton North
+  city: Melbourne
+  state: VIC
+  postcode: 3054
+  country: AU
+ncc_classification: Class 9a
+area_m2_total: 200
+area_breakdown:
+  consult_rooms: 84  # 6 rooms × 14m²
+  waiting_and_reception: 50
+  utility_and_sterile: 22
+  staff_amenities: 24
+  toilets_and_amenities: 20
+consult_rooms: 6
+schedule:
+  practical_completion: 2026-10-30
+  ffe_install_start: 2026-09-15
+  ffe_install_end: 2026-10-20
+targets:
+  embodied_carbon_kgco2e_per_m2: 650
+  cost_basis: materials_trade_price
+  budget_aud_materials: 320000
+  contingency_aud_materials: 40000
+team:
+  architect: Studio Albers (fictional)
+  builder: Fenton Construction (fictional)
+notes: |
+  Warehouse conversion to NCC Class 9a healthcare. Infection control drives finish
+  selection — antimicrobial vinyl flooring throughout clinical zones, hygiene-coved
+  skirtings, hands-free tapware in consult rooms, AS 1428.1 accessible amenities
+  throughout. Acoustic separation between consult rooms critical for patient
+  confidentiality. DDA Premises Standards apply throughout public zones.

@@ -1,0 +1,217 @@
+# Australian compliance rules — 15 rules across NCC / AS / WELS
+# Used by the MCP server's check_compliance tool to evaluate ffe_schedule rows.
+# Rules match on `applies_when` and evaluate via:
+#   - attribute check (product field meets threshold)
+#   - text pattern (ncc_notes contains string)
+#   - cross-row aggregation (every X room has a Y row)
+# Rules are data, not code — extend by adding YAML, no agent changes needed.
+
+# ===== Slip resistance — AS 4586 / NCC D3 =====
+
+- rule_id: SLIP-WET-001
+  source: AS 4586-2013 / NCC Vol 1 Part D3
+  jurisdiction: AU
+  category: Flooring
+  applies_when:
+    category: Tiles
+    room_in: [Bath, Ensuite, Powder, WC]
+  check:
+    attribute: slip_rating
+    minimum: P3
+  severity: blocker
+  description: Wet-area floor tiles must achieve minimum P3 slip rating.
+
+- rule_id: SLIP-SHWR-001
+  source: AS 4586-2013
+  jurisdiction: AU
+  category: Flooring
+  applies_when:
+    category: Tiles
+    notes_contains: shower floor
+  check:
+    attribute: slip_rating
+    minimum: P4
+  severity: blocker
+  description: Shower-floor tiles must achieve minimum P4 slip rating.
+
+- rule_id: SLIP-EXT-001
+  source: AS 4586-2013
+  jurisdiction: AU
+  category: Flooring
+  applies_when:
+    category: Tiles
+    notes_contains: External
+  check:
+    attribute: slip_rating
+    minimum: P5
+  severity: blocker
+  description: External wet-area paving must achieve minimum P5 slip rating.
+
+# ===== Accessibility — AS 1428.1 =====
+
+- rule_id: ACCESS-TAP-001
+  source: AS 1428.1-2009 Clause 17
+  jurisdiction: AU
+  category: Tapware
+  applies_when:
+    category: Tapware
+    room_in: [Bath, Ensuite, Powder, WC]
+  check:
+    attribute: accessibility_AS1428
+    expected: Yes
+  severity: warning
+  description: Wet-area tapware should be lever-handle and AS 1428.1 compliant (best practice; mandatory for accessible units).
+
+- rule_id: ACCESS-DOOR-001
+  source: AS 1428.1-2009 Clause 13.5
+  jurisdiction: AU
+  category: Hardware
+  applies_when:
+    category: Hardware
+    notes_contains: Lever
+  check:
+    attribute: accessibility_AS1428
+    expected: Yes
+  severity: warning
+  description: Door hardware must be operable with one hand without grasping or twisting (lever handles, max 13.5N force).
+
+- rule_id: ACCESS-WC-001
+  source: AS 1428.1-2009 Clause 15
+  jurisdiction: AU
+  category: Sanitaryware
+  applies_when:
+    category: Sanitaryware
+    notes_contains: WC
+  check:
+    attribute: ncc_notes
+    contains: AS 1428
+  severity: warning
+  description: WCs in accessible units must meet AS 1428.1 pan seat height (460–480mm). Flag all WCs for review of accessibility designation per project.
+
+# ===== Fire / Spread of fire — NCC C1.10, AS ISO 9239 =====
+
+- rule_id: FIRE-WALL-001
+  source: NCC Vol 1 Spec C1.10
+  jurisdiction: AU
+  category: Wall lining
+  applies_when:
+    category: Tiles
+    room_in: [Lobby, Corridor]
+    notes_contains: wall
+  check:
+    attribute: fire_group
+    allowed: [Group 1, Group 2]
+  severity: blocker
+  description: Class 2 common-area wall linings require Group 1 or 2 fire classification.
+
+- rule_id: FIRE-FLR-COM-001
+  source: NCC Vol 1 Spec C1.10a
+  jurisdiction: AU
+  category: Flooring
+  applies_when:
+    category: Flooring
+    room_in: [Lobby, Corridor]
+  check:
+    attribute: fire_group
+    allowed: [Group 1, Group 2]
+  severity: blocker
+  description: Class 2 common-area floor coverings require Group 1 or 2 fire classification.
+
+# ===== Water efficiency — WELS scheme + NCC Vol 3 =====
+
+- rule_id: WELS-TAP-001
+  source: WELS Scheme (Water Efficiency Labelling Standards Act 2005)
+  jurisdiction: AU
+  category: Tapware
+  applies_when:
+    category: Tapware
+  check:
+    attribute: ncc_notes
+    contains: WELS
+  severity: warning
+  description: All tapware must be WELS-rated and labelled. Minimum 4-star recommended for new residential.
+
+- rule_id: WELS-WC-001
+  source: WELS Scheme + NCC Vol 3
+  jurisdiction: AU
+  category: Sanitaryware
+  applies_when:
+    category: Sanitaryware
+    notes_contains: WC
+  check:
+    attribute: ncc_notes
+    contains: WELS 4-star
+  severity: blocker
+  description: WCs must be dual-flush WELS 4-star or higher (mandatory under WELS scheme).
+
+# ===== Ventilation — NCC F4 / AS 1668.2 =====
+
+- rule_id: VENT-BATH-001
+  source: NCC Vol 1 F4.5 / AS 1668.2-2012
+  jurisdiction: AU
+  category: Appliances
+  applies_when:
+    aggregation: every_unit_room
+    unit_room_categories: [Bath, Ensuite, Powder]
+  check:
+    requires_row_with:
+      category: Appliances
+      ncc_notes_contains: AS 1668.2
+  severity: blocker
+  description: Every bathroom, ensuite and powder room must have a mechanical exhaust fan (continuous ≥25 L/s or intermittent ≥40 L/s) per AS 1668.2.
+
+- rule_id: VENT-KIT-001
+  source: NCC Vol 1 F4.12 / AS 1668.2-2012
+  jurisdiction: AU
+  category: Appliances
+  applies_when:
+    aggregation: every_unit_room
+    unit_room_categories: [Kitchen]
+  check:
+    requires_row_with:
+      category: Appliances
+      notes_contains: rangehood
+  severity: blocker
+  description: Every kitchen must have a mechanical rangehood (≥40 L/s extraction) per AS 1668.2.
+
+# ===== Lighting — AS/NZS 60598, AS/NZS 3000 =====
+
+- rule_id: LIGHT-SAFETY-001
+  source: AS/NZS 60598
+  jurisdiction: AU
+  category: Lighting
+  applies_when:
+    category: Lighting
+  check:
+    attribute: ncc_notes
+    contains: SAA-approved
+  severity: warning
+  description: All luminaires should be SAA-approved (compliant with AS/NZS 60598).
+
+- rule_id: LIGHT-WET-001
+  source: AS/NZS 3000 Wiring Rules — wet area zone classification
+  jurisdiction: AU
+  category: Lighting
+  applies_when:
+    category: Lighting
+    room_in: [Bath, Ensuite, Powder, WC]
+  check:
+    attribute: ncc_notes
+    contains: IP44
+  severity: blocker
+  description: Wet-area luminaires require minimum IP44 rating per AS/NZS 3000 zone classification.
+
+# ===== Finishes — Indoor air quality =====
+
+- rule_id: FIN-VOC-001
+  source: Green Building Council of Australia / NCC F2 (indoor air quality)
+  jurisdiction: AU
+  category: Finishes
+  applies_when:
+    category: Finishes
+    notes_contains: paint
+  check:
+    attribute: ncc_notes
+    contains: Low-VOC
+  severity: warning
+  description: Interior paints should be low-VOC (<5 g/L) for indoor air quality.

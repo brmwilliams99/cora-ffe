@@ -1,0 +1,20 @@
+# Keep build contexts small and secrets out of the images.
+**/.venv
+**/__pycache__
+**/*.pyc
+**/*.log
+.git
+.claude
+.vscode
+.DS_Store
+ui/.env
+ui/_work
+deploy
+docs
+knowledge
+data
+catalog
+compliance
+agent/test outputs
+*.pptx
+*.rtf

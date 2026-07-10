@@ -1,0 +1,36 @@
+project_id: HOS-EOR-2026
+name: Ember & Oak
+type: Hospitality fit-out — restaurant and bar
+client: Ember Hospitality Group (fictional)
+location:
+  address: 248 Brunswick Street
+  suburb: Fitzroy
+  city: Melbourne
+  state: VIC
+  postcode: 3065
+  country: AU
+ncc_classification: Class 6
+area_m2_total: 240
+area_breakdown:
+  dining_and_bar: 180
+  commercial_kitchen: 40
+  toilets: 20
+seating_capacity: 60
+schedule:
+  practical_completion: 2026-08-30
+  ffe_install_start: 2026-07-15
+  ffe_install_end: 2026-08-20
+targets:
+  embodied_carbon_kgco2e_per_m2: 700
+  cost_basis: materials_trade_price
+  budget_aud_materials: 240000
+  contingency_aud_materials: 30000
+team:
+  architect: Studio Albers (fictional)
+  builder: Fenton Construction (fictional)
+notes: |
+  Boutique 60-seat restaurant with full bar. Material palette: warm timber, brushed
+  brass accents, soft acoustic treatment to manage hospitality noise levels.
+  Heritage Victorian shopfront — original tessellated tile entry and pressed-metal
+  ceiling to be retained in dining (impacts lighting and acoustic baffle approach).
+  Loose dining chairs ×40 specified under separate tender.

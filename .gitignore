@@ -1,0 +1,29 @@
+# --- secrets (never commit) ---
+ui/.env
+deploy/.secrets
+**/*.env
+
+# --- virtual environments ---
+**/.venv/
+
+# --- python ---
+__pycache__/
+*.pyc
+*.pyo
+
+# --- generated / working files ---
+ui/_work/
+**/*_annotated*.png
+**/*_florence*.png
+infra/*.json
+
+# --- local tooling config (personal, not shared) ---
+.claude/
+
+# --- logs / OS ---
+*.log
+.DS_Store
+
+# --- large reference binaries (not needed in source control) ---
+*.pptx
+*.rtf
