@@ -1,0 +1,75 @@
+name: deploy
+
+# MANUAL apply. This does not run on push. After you have read the plan from the
+# 'plan' workflow and you are happy, run this from the Actions tab (Run workflow).
+# That click is the approval gate. (Requires the Postgres server to be running.)
+#
+# One-time repo configuration (Settings -> Secrets and variables -> Actions),
+# after your first local deploy with scripts/deploy.sh:
+#   variables: AZURE_RG, ACR_NAME (from the deploy outputs),
+#              ENTRA_ADMIN_OID, ENTRA_ADMIN_UPN
+#   secrets:   AZURE_CLIENT_ID, AZURE_TENANT_ID, AZURE_SUBSCRIPTION_ID  (OIDC)
+#              UI_PW
+
+# Give each manual run a definitive title in the Actions list (instead of a bare
+# "deploy #N"): the commit SHA that is going live — this is the exact image tag
+# deployed to Azure, so it matches the plan's what-if and the running container.
+# Any note typed in the Run workflow box is appended as a human label.
+run-name: "Deploy ${{ github.sha }} by ${{ github.actor }}${{ inputs.note && format(' — {0}', inputs.note) || '' }}"
+
+on:
+  workflow_dispatch:
+    inputs:
+      note:
+        description: "Optional: what are you deploying? Shows in the run title."
+        required: false
+        type: string
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # Write a plain-English summary to the run's page so you can see exactly
+      # which commit is being deployed without decoding the raw logs.
+      - name: Show what is being deployed
+        run: |
+          {
+            echo "### Deploying to ${{ vars.AZURE_RG }}"
+            echo ""
+            echo "| Field | Value |"
+            echo "|-------|-------|"
+            echo "| Commit | \`$(git rev-parse --short HEAD)\` |"
+            echo "| Message | $(git log -1 --pretty=%s) |"
+            echo "| Branch | ${{ github.ref_name }} |"
+            echo "| Triggered by | ${{ github.actor }} |"
+            echo "| Image tag | \`${{ github.sha }}\` |"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Azure login (OIDC)
+        uses: azure/login@v2
+        with:
+          client-id: ${{ secrets.AZURE_CLIENT_ID }}
+          tenant-id: ${{ secrets.AZURE_TENANT_ID }}
+          subscription-id: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
+
+      - name: Build and push images (tagged with the commit SHA)
+        run: |
+          az acr build -r "${{ vars.ACR_NAME }}" -t cora-ui:${{ github.sha }}  -f ui/Dockerfile .
+          az acr build -r "${{ vars.ACR_NAME }}" -t florence:${{ github.sha }} -f florence_test/Dockerfile .
+
+      - name: Deploy infrastructure (Bicep)
+        env:
+          UI_PW: ${{ secrets.UI_PW }}
+          ENTRA_ADMIN_OID: ${{ vars.ENTRA_ADMIN_OID }}
+          ENTRA_ADMIN_UPN: ${{ vars.ENTRA_ADMIN_UPN }}
+          IMAGE_TAG: ${{ github.sha }}
+        run: |
+          az deployment group create -g "${{ vars.AZURE_RG }}" \
+            -f infra/main.bicep -p infra/sample.bicepparam \
+            --query "properties.outputs"

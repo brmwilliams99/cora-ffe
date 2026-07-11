@@ -1,0 +1,43 @@
+name: plan
+
+# Runs automatically on every push to main. Previews the infrastructure change
+# with what-if and changes NOTHING. Read the result, then run the 'deploy'
+# workflow manually to apply. (Requires the Postgres server to be running.)
+#
+# One-time repo configuration (Settings -> Secrets and variables -> Actions),
+# after your first local deploy with scripts/deploy.sh:
+#   variables: AZURE_RG, ACR_NAME (from the deploy outputs),
+#              ENTRA_ADMIN_OID, ENTRA_ADMIN_UPN
+#   secrets:   AZURE_CLIENT_ID, AZURE_TENANT_ID, AZURE_SUBSCRIPTION_ID  (OIDC)
+#              UI_PW
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Azure login (OIDC)
+        uses: azure/login@v2
+        with:
+          client-id: ${{ secrets.AZURE_CLIENT_ID }}
+          tenant-id: ${{ secrets.AZURE_TENANT_ID }}
+          subscription-id: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
+
+      - name: What-if (preview only, applies nothing)
+        env:
+          UI_PW: ${{ secrets.UI_PW }}
+          ENTRA_ADMIN_OID: ${{ vars.ENTRA_ADMIN_OID }}
+          ENTRA_ADMIN_UPN: ${{ vars.ENTRA_ADMIN_UPN }}
+          IMAGE_TAG: ${{ github.sha }}
+        run: |
+          az deployment group what-if -g "${{ vars.AZURE_RG }}" \
+            -f infra/main.bicep -p infra/sample.bicepparam
