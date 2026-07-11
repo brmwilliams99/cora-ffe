@@ -71,13 +71,13 @@ The agent in AI Toolkit will pick this up automatically and list the 8 tools.
 
 See [../docs/data_schema.md](../docs/data_schema.md). Tables:
 
-- `suppliers` — 18 firm-approved trade suppliers
-- `products` — 51 approved products with cost, carbon, compliance attributes
-- `projects` — 4 synthetic projects (residential, hospitality, commercial, healthcare)
-- `ffe_schedule` — 251 FF&E line items across the 4 projects
-- `compliance_rules` — 15 Aus rules (NCC + AS + WELS)
+- `suppliers` - 18 firm-approved trade suppliers
+- `products` - 51 approved products with cost, carbon, compliance attributes
+- `projects` - 4 synthetic projects (residential, hospitality, commercial, healthcare)
+- `ffe_schedule` - 251 FF&E line items across the 4 projects
+- `compliance_rules` - 15 Aus rules (NCC + AS + WELS)
 
-Plus the view `v_ffe_enriched` that joins FF&E rows to their products and suppliers — the agent's primary read surface.
+Plus the view `v_ffe_enriched` that joins FF&E rows to their products and suppliers - the agent's primary read surface.
 
 ## Project IDs
 
@@ -92,18 +92,18 @@ Plus the view `v_ffe_enriched` that joins FF&E rows to their products and suppli
 
 The `check_compliance` tool handles three rule shapes:
 
-1. **Attribute checks** — e.g. `slip_rating >= P3` on the products table
-2. **Text pattern checks** — e.g. `ncc_notes contains "WELS 4-star"`. Checked against both the FF&E row's `notes` *and* the product's `ncc_notes` so either source can satisfy the rule.
-3. **Cross-row aggregation** — e.g. "every Bath room must have an exhaust fan row". The tool finds every (unit_type, room) tuple that triggers the rule, then checks whether at least one matching row exists.
+1. **Attribute checks** - e.g. `slip_rating >= P3` on the products table
+2. **Text pattern checks** - e.g. `ncc_notes contains "WELS 4-star"`. Checked against both the FF&E row's `notes` *and* the product's `ncc_notes` so either source can satisfy the rule.
+3. **Cross-row aggregation** - e.g. "every Bath room must have an exhaust fan row". The tool finds every (unit_type, room) tuple that triggers the rule, then checks whether at least one matching row exists.
 
-Adding a new rule means appending YAML to `../compliance/aus_rules_sample.yaml` and reloading the data — no Python or SQL change.
+Adding a new rule means appending YAML to `../compliance/aus_rules_sample.yaml` and reloading the data - no Python or SQL change.
 
-## Production notes (for task #7 — Azure deploy)
+## Production notes (Azure deploy)
 
 This is the dev setup. For Azure deployment:
 
 - Swap local Postgres for Azure Database for PostgreSQL Flexible Server
-- `CORA_DB_URL` already pulled from env — set in Azure Container App config
-- Add psycopg connection pool (`psycopg_pool.ConnectionPool`) — current code opens a fresh connection per query
+- `CORA_DB_URL` already pulled from env - set in Azure Container App config
+- Add psycopg connection pool (`psycopg_pool.ConnectionPool`) - current code opens a fresh connection per query
 - Wrap each tool's body in a try/except with structured logging for Foundry observability
 - Add row-level security if going multi-tenant (per-firm isolation)

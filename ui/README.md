@@ -1,4 +1,4 @@
-# Cora UI — thin Gradio front-end
+# Cora UI - thin Gradio front-end
 
 Upload an interior render or site photo, get the annotated image plus a
 catalog-match table, in the browser. Reuses the proven pipeline:
@@ -36,10 +36,10 @@ cp .env.example .env        # then fill in FOUNDRY_RESOURCE + FOUNDRY_API_KEY
 
 ## What you must supply in `.env`
 
-- `FOUNDRY_RESOURCE` — your Foundry resource name (e.g. `cora-ffe`).
-- `FOUNDRY_API_KEY` — the resource key (from the Foundry/Azure portal, resource
+- `FOUNDRY_RESOURCE` - your Foundry resource name (e.g. `cora-ffe`).
+- `FOUNDRY_API_KEY` - the resource key (from the Foundry/Azure portal, resource
   Overview). Leave blank to use Entra ID instead.
-- `LLM_MODEL` — the deployment name of your Sonnet (or other) model.
+- `LLM_MODEL` - the deployment name of your Sonnet (or other) model.
 
 ## Run order
 

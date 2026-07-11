@@ -1,4 +1,4 @@
-# Data schema — cora-zava-demo
+# Data schema
 
 This document defines the data model the agent and MCP server operate on. The same schema is used across all four synthetic projects (residential, hospitality, commercial, healthcare) so the agent and tools generalise.
 
@@ -35,7 +35,7 @@ Firm-wide approved supplier list. Roughly 30 suppliers in the full build.
 
 ## 2. `products`
 
-The firm's approved catalog — every product they're willing to specify. Rich attributes so the agent can do compliance, carbon, and procurement reasoning without external calls. ~30 in the deep build, ~100 across all four projects.
+The firm's approved catalog - every product they're willing to specify. Rich attributes so the agent can do compliance, carbon, and procurement reasoning without external calls. ~30 in the deep build, ~100 across all four projects.
 
 | Column | Type | Notes |
 |---|---|---|
@@ -78,7 +78,7 @@ The familiar architect's spreadsheet. One row per item specified for a project. 
 | finish_specified | str | One of the finishes_available |
 | qty_per_unit | int | |
 | total_qty | int | qty_per_unit × number_of_units |
-| total_cost_aud_materials | float | total_qty × unit_cost_aud_materials. Materials trade price only — see Cost basis section below. |
+| total_cost_aud_materials | float | total_qty × unit_cost_aud_materials. Materials trade price only - see Cost basis section below. |
 | status | enum | Specified / Tendered / Approved / Ordered / Delivered / Installed |
 | install_date_required | date | |
 | notes | str | |
@@ -110,7 +110,7 @@ builder: Fenton Construction (fictional)
 
 ## 5. `compliance_rules`
 
-YAML, one file per jurisdiction. Rules are *data*, not code — the agent reads them and applies them via the MCP server's `check_compliance` tool.
+YAML, one file per jurisdiction. Rules are *data*, not code - the agent reads them and applies them via the MCP server's `check_compliance` tool.
 
 ```yaml
 - rule_id: SLIP-WET-001
@@ -129,7 +129,7 @@ YAML, one file per jurisdiction. Rules are *data*, not code — the agent reads 
 
 ## Cost basis
 
-**All `_aud_materials` fields are materials at trade price only.** This is the standard "specifier's column" in an architect's FF&E schedule — what the architect signs off, before the QS or builder layers everything else on top.
+**All `_aud_materials` fields are materials at trade price only.** This is the standard "specifier's column" in an architect's FF&E schedule - what the architect signs off, before the QS or builder layers everything else on top.
 
 Excluded from materials cost:
 - Installation labour (electrician, plumber, tiler, joiner, painter, etc.)
@@ -163,6 +163,6 @@ Typical labour multipliers by category (encoded per-product for precision):
 ## Why this shape
 
 - **Three normalised tables** (suppliers / products / ffe_schedule) lets the agent answer "what other tapware does this supplier offer?" and "find alternatives in the same category under $X with similar carbon" cheaply.
-- **Carbon and compliance attributes live on `products`**, not on schedule rows — they're properties of the item, not the spec. This means a single product update propagates.
-- **Compliance rules are data** — adding a new NCC rule means editing YAML, not the agent. The agent's MCP tool just walks the rules and reports.
+- **Carbon and compliance attributes live on `products`**, not on schedule rows - they're properties of the item, not the spec. This means a single product update propagates.
+- **Compliance rules are data** - adding a new NCC rule means editing YAML, not the agent. The agent's MCP tool just walks the rules and reports.
 - **Project metadata captured** so the agent can reason about install dates vs lead times (procurement use case) and per-m² carbon (sustainability use case) without the architect repeating themselves.

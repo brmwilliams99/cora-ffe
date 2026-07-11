@@ -12,10 +12,10 @@ name: deploy
 #              UI_PW
 
 # Give each manual run a definitive title in the Actions list (instead of a bare
-# "deploy #N"): the commit SHA that is going live — this is the exact image tag
+# "deploy #N"): the commit SHA that is going live - this is the exact image tag
 # deployed to Azure, so it matches the plan's what-if and the running container.
 # Any note typed in the Run workflow box is appended as a human label.
-run-name: "Deploy ${{ github.sha }} by ${{ github.actor }}${{ inputs.note && format(' — {0}', inputs.note) || '' }}"
+run-name: "Deploy ${{ github.sha }} by ${{ github.actor }}${{ inputs.note && format(' - {0}', inputs.note) || '' }}"
 
 on:
   workflow_dispatch:

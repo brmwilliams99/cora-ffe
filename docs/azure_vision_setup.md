@@ -1,23 +1,23 @@
-# Azure AI Vision setup — accurate bounding boxes
+# Azure AI Vision setup - accurate bounding boxes
 
 The `detect_objects` MCP tool uses Azure AI Vision (Image Analysis 4.0) to produce
 accurate bounding boxes for the annotation workflow. This is the "right tool for
-the job" — a purpose-built computer-vision model does spatial localisation far
+the job" - a purpose-built computer-vision model does spatial localisation far
 better than an LLM estimating coordinates. The LLM still does the FF&E
 identification and catalog matching; Vision just supplies the boxes.
 
 ## What it does and doesn't do
 
-- **Does:** tight boxes for discrete objects — furniture, fixtures, appliances
+- **Does:** tight boxes for discrete objects - furniture, fixtures, appliances
   (sofa, dining table, pendant, sink, oven, potted plant). Plus short dense
   captions ("a wooden kitchen cabinet") with boxes.
-- **Doesn't:** box surface finishes — flooring, wall finish, tile, cove lighting
+- **Doesn't:** box surface finishes - flooring, wall finish, tile, cove lighting
   are not discrete "objects" in its taxonomy. The agent estimates those itself.
 - **Labels are generic** ("sink", "cabinet"), not trade names. The LLM maps each
   detected region to the specific FF&E item and catalog product.
 
 For FF&E-aware boxes (labelling pendants/tapware/joinery directly), you would
-train **Azure Custom Vision** on labelled renders — a larger effort, phase 2.
+train **Azure Custom Vision** on labelled renders - a larger effort, phase 2.
 
 ## 1. Provision the resource
 
@@ -26,10 +26,10 @@ In the Azure Portal:
 1. Create a **Computer Vision** (Azure AI Vision) resource, or use an existing
    **Azure AI Services multi-service** resource.
 2. **Region matters:** Image Analysis 4.0 features (object detection, dense
-   captions) are only available in certain regions — e.g. East US, West US 2,
+   captions) are only available in certain regions - e.g. East US, West US 2,
    West Europe, Southeast Asia. Pick a supported region. (Your Foundry project is
    in East US 2, which is supported.)
-3. **Pricing tier:** the free tier (F0) is enough for demo use — 20 calls/minute,
+3. **Pricing tier:** the free tier (F0) is enough for demo use - 20 calls/minute,
    5,000/month. Standard (S1) is ~AUD $1.50 per 1,000 transactions if you exceed
    the free tier. Demo-scale cost is effectively zero.
 4. Once created, open the resource → **Keys and Endpoint** → copy the **Endpoint**
@@ -38,7 +38,7 @@ In the Azure Portal:
 ## 2. Configure the MCP server
 
 Put the endpoint and key in the MCP server's env block in `~/.aitk/mcp.json`
-(the Foundry Toolkit's config — see `docs/mcp_config_map.md`):
+(the Foundry Toolkit's config):
 
 ```json
 "env": {
@@ -48,7 +48,7 @@ Put the endpoint and key in the MCP server's env block in `~/.aitk/mcp.json`
 }
 ```
 
-The placeholders are already in the file — just fill in the two values.
+The placeholders are already in the file - just fill in the two values.
 
 ## 3. Install the SDK
 
@@ -93,15 +93,15 @@ This is the hybrid: CV for localisation, LLM for identification and matching.
 
 ## Cost
 
-- Free tier (F0): 5,000 calls/month free — demo use is free.
+- Free tier (F0): 5,000 calls/month free - demo use is free.
 - Standard (S1): ~AUD $1.50 / 1,000 calls beyond that.
 - One annotation run = one `detect_objects` call. Negligible at demo scale.
 
 ## Troubleshooting
 
-- **"Azure AI Vision is not configured"** — the env vars are empty. Fill them in
+- **"Azure AI Vision is not configured"** - the env vars are empty. Fill them in
   `~/.aitk/mcp.json` and restart.
-- **"azure-ai-vision-imageanalysis is not installed"** — run `pip install -r requirements.txt` in the venv.
-- **400 / feature-not-supported** — your resource's region doesn't support Image
+- **"azure-ai-vision-imageanalysis is not installed"** - run `pip install -r requirements.txt` in the venv.
+- **400 / feature-not-supported** - your resource's region doesn't support Image
   Analysis 4.0 object detection or dense captions. Recreate in a supported region.
-- **401** — wrong key or endpoint. Re-copy from the portal's Keys and Endpoint page.
+- **401** - wrong key or endpoint. Re-copy from the portal's Keys and Endpoint page.

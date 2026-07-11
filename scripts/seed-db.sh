@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
-# One-time database setup after ./scripts/deploy.sh — the steps a template cannot
+# One-time database setup after ./scripts/deploy.sh - the steps a template cannot
 # do, because they happen inside Postgres, not in Azure Resource Manager:
 #
 #   1. allow this machine's IP through the server firewall (removed at the end)
-#   2. create the managed identity's DB login role (pgaadauth_create_principal —
+#   2. create the managed identity's DB login role (pgaadauth_create_principal -
 #      run against the `postgres` maintenance database; roles are cluster-wide)
 #   3. apply the schema and load the demo catalogue (as you, the Entra admin)
 #   4. grant the app identity access to the seeded tables
@@ -70,7 +70,7 @@ with get_db_connection(autocommit=True) as conn:
         "SELECT 1 FROM pg_roles WHERE rolname = %s", (role,)
     ).fetchone()
     if exists:
-        print(f"role '{role}' already exists — skipping")
+        print(f"role '{role}' already exists - skipping")
     else:
         conn.execute(
             "SELECT * FROM pgaadauth_create_principal_with_oid(%s, %s, 'service', false, false)",

@@ -1,14 +1,14 @@
-// Cora sample infrastructure — the complete desired state for one resource group.
+// Cora sample infrastructure - the complete desired state for one resource group.
 //
 // Deploy into an EMPTY resource group with no pre-existing resources. The four
 // globally-unique names (ACR, Postgres, Foundry, Key Vault) default to namePrefix
 // plus a hash of the resource-group id, so they are stable across your own
 // re-deploys and never collide with anyone else's. Override any name parameter
-// to choose your own (each has its own Azure naming rules — see the comments).
+// to choose your own (each has its own Azure naming rules - see the comments).
 //
 // Container images are a bootstrap exception: the two Container Apps need their
 // images to exist in ACR before they can be created, and ACR is created by this
-// template. From scratch, deploy twice — first with deployApps=false, then
+// template. From scratch, deploy twice - first with deployApps=false, then
 // `az acr build` both images, then again with deployApps=true (the default).
 // scripts/deploy.sh does this sequencing for you.
 //
@@ -26,7 +26,7 @@ param namePrefix string = 'cora'
 @description('Primary region for all resources.')
 param location string = 'eastus2'
 
-@description('Region of the user-assigned identities. Defaults to the primary region. Only pin it separately if your identities must live elsewhere — recreating an identity rotates its client ID and breaks OIDC federation and role assignments.')
+@description('Region of the user-assigned identities. Defaults to the primary region. Only pin it separately if your identities must live elsewhere - recreating an identity rotates its client ID and breaks OIDC federation and role assignments.')
 param identityLocation string = location
 
 // Globally-unique (DNS) names. uniqueString is deterministic per subscription +
@@ -38,7 +38,7 @@ param acrName string = '${namePrefix}acr${uniqueString(resourceGroup().id)}'
 param pgServerName string = '${namePrefix}-pg-${uniqueString(resourceGroup().id)}'
 @description('Foundry account; also its subdomain, so globally unique.')
 param foundryName string = '${namePrefix}-ai-${uniqueString(resourceGroup().id)}'
-@description('Key Vault: 3-24 chars, globally unique — the reason namePrefix is capped at 9.')
+@description('Key Vault: 3-24 chars, globally unique - the reason namePrefix is capped at 9.')
 param keyVaultName string = '${namePrefix}kv${uniqueString(resourceGroup().id)}'
 
 // Resource-group-scoped names: only need to be unique within the group.
@@ -64,7 +64,7 @@ param entraAdminName string
 // ---------- app config ----------
 param imageTag string = 'latest'
 
-// The model is a choice, not a fixture — but it must be a multimodal model with
+// The model is a choice, not a fixture - but it must be a multimodal model with
 // tool calling (the pipeline sends images and drives tools), and the prompts are
 // tuned against Claude Sonnet. To use e.g. a GPT model instead, set llmModel,
 // llmModelFormat ('OpenAI') and llmModelVersion together; the app picks its
@@ -292,7 +292,7 @@ resource pgFw 'Microsoft.DBforPostgreSQL/flexibleServers/firewallRules@2023-12-0
   properties: { startIpAddress: '0.0.0.0', endIpAddress: '0.0.0.0' }
 }
 
-// Entra admin on the server — lets a human manage Entra DB roles.
+// Entra admin on the server - lets a human manage Entra DB roles.
 resource pgEntraAdmin 'Microsoft.DBforPostgreSQL/flexibleServers/administrators@2023-12-01-preview' = {
   parent: pg
   name: entraAdminObjectId
@@ -304,7 +304,7 @@ resource pgEntraAdmin 'Microsoft.DBforPostgreSQL/flexibleServers/administrators@
   dependsOn: [ pgDb ]
 }
 
-// >>> MANUAL (non-declarative) one-time step — the managed identity's DB login role
+// >>> MANUAL (non-declarative) one-time step - the managed identity's DB login role
 // cannot be declared in ARM. After deploy, scripts/seed-db.sh creates it with
 // pgaadauth_create_principal (against the `postgres` database; roles are
 // cluster-wide), applies the schema, seeds the catalogue, and grants access.

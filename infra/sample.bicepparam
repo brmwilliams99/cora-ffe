@@ -1,5 +1,5 @@
 // Deploy-time values, read from the environment. Resource names are NOT pinned
-// here — the template derives stable, globally-unique names from your resource
+// here - the template derives stable, globally-unique names from your resource
 // group, so this file works unchanged for every deployer.
 //
 //   UI_PW             the app's demo-login password (stored in Key Vault)
@@ -17,7 +17,7 @@ param llmModel = readEnvironmentVariable('LLM_MODEL', 'claude-sonnet-4-6')
 param llmModelFormat = readEnvironmentVariable('LLM_MODEL_FORMAT', 'Anthropic')
 param llmModelVersion = readEnvironmentVariable('LLM_MODEL_VERSION', '1')
 
-// Anthropic marketplace attestation — accepts the Anthropic terms on deploy, so
+// Anthropic marketplace attestation - accepts the Anthropic terms on deploy, so
 // these must describe YOUR organisation (deploy.sh refuses to run without the
 // name). Ignored when deploying a non-Anthropic model.
 param modelProviderOrgName = readEnvironmentVariable('CLAUDE_ORGANIZATION_NAME', '')

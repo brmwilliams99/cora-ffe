@@ -7,7 +7,7 @@
 #   RG        resource group name       (default rg-cora-sample)
 #   LOCATION  Azure region              (default eastus2)
 #   LLM_MODEL / LLM_MODEL_FORMAT / LLM_MODEL_VERSION
-#             deploy a different Foundry model — the fallback if your
+#             deploy a different Foundry model - the fallback if your
 #             subscription has no Claude quota. Must be a multimodal model
 #             with tool calling, e.g.:
 #               LLM_MODEL=gpt-5.4-mini LLM_MODEL_FORMAT=OpenAI \
@@ -15,7 +15,7 @@
 #
 # What it does, and why it is more than one `az deployment` call:
 #   1. creates the resource group
-#   2. deploys the template with deployApps=false — everything except the two
+#   2. deploys the template with deployApps=false - everything except the two
 #      Container Apps, which cannot be created until their images exist
 #   3. builds both container images in Azure (az acr build; no local Docker)
 #   4. deploys the template again in full; retries, because role assignments
@@ -30,7 +30,7 @@ DEPLOYMENT_NAME="cora-sample"
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 
 # ---------- preflight ----------
-command -v az >/dev/null || { echo "ERROR: Azure CLI (az) not found — https://aka.ms/azure-cli"; exit 1; }
+command -v az >/dev/null || { echo "ERROR: Azure CLI (az) not found - https://aka.ms/azure-cli"; exit 1; }
 az account show >/dev/null 2>&1 || { echo "ERROR: not logged in. Run: az login"; exit 1; }
 
 if [[ -z "${UI_PW:-}" ]]; then
@@ -40,7 +40,7 @@ if [[ -z "${UI_PW:-}" ]]; then
 fi
 
 # Anthropic deployments carry a marketplace attestation that accepts Anthropic's
-# terms as your organisation — so the organisation name is required, with no
+# terms as your organisation - so the organisation name is required, with no
 # default. Review first: https://www.anthropic.com/legal/commercial-terms
 if [[ "${LLM_MODEL_FORMAT:-Anthropic}" == "Anthropic" && -z "${CLAUDE_ORGANIZATION_NAME:-}" ]]; then
   echo "ERROR: CLAUDE_ORGANIZATION_NAME is not set."
@@ -71,7 +71,7 @@ echo "== image tag: $IMAGE_TAG =="
 az group create -n "$RG" -l "$LOCATION" ${TAGS:+--tags $TAGS} -o none
 
 # ---------- 2. first pass: everything except the Container Apps ----------
-echo "== deploy pass 1/2: platform (no apps — their images do not exist yet) =="
+echo "== deploy pass 1/2: platform (no apps - their images do not exist yet) =="
 DEPLOY_APPS=false az deployment group create -g "$RG" -n "$DEPLOYMENT_NAME" \
   -f "$ROOT/infra/main.bicep" -p "$ROOT/infra/sample.bicepparam" -o none
 
@@ -85,7 +85,7 @@ build_if_missing() {
   local repo=$1 dockerfile=$2
   if [[ "${FORCE_BUILD:-}" != "true" ]] && \
      az acr repository show-tags -n "$ACR" --repository "$repo" -o tsv 2>/dev/null | grep -qx "$IMAGE_TAG"; then
-    echo "== $repo:$IMAGE_TAG already in ACR — skipping build =="
+    echo "== $repo:$IMAGE_TAG already in ACR - skipping build =="
   else
     az acr build -r "$ACR" -t "$repo:$IMAGE_TAG" -f "$dockerfile" "$ROOT"
   fi
