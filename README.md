@@ -23,6 +23,45 @@ items and decides catalogue matches, calling the catalogue search as a tool. A
 visual locator (Florence-2) places each pin. The app draws the pins and legend and
 builds the on-page table; the pins are then editable in the browser.
 
+```mermaid
+flowchart LR
+    user([Browser])
+    ui["cora-ui<br/>(Gradio app + tool loop)"]
+    foundry["Azure AI Foundry<br/>Claude Sonnet"]
+    pg[("PostgreSQL<br/>product catalogue")]
+    florence["florence<br/>(Florence-2 locator)"]
+
+    user -- "upload render" --> ui
+    ui <-- "Messages API + tool calls" --> foundry
+    ui -- "find_products" --> pg
+    ui -- "annotate_image" --> florence
+    ui -- "pinned image + match table" --> user
+```
+
+The catalogue and pin tools run in-process inside `cora-ui`; the model drives
+them through the tool loop. Every arrow into an Azure service authenticates as
+the app's managed identity with an Entra token. There are no API keys or
+connection strings on any of them.
+
+## Design choices
+
+- **Data stays in the tenant.** The model runs in Azure AI Foundry inside your
+  own subscription. Renders and catalogue data are processed within your Azure
+  boundary, not sent to a third-party API.
+- **Identities, not credentials.** Postgres is Entra-only (no database password
+  exists to leak or rotate), the Foundry account has key auth disabled, and
+  image pulls use the managed identity. The stack holds exactly one secret, the
+  demo login, in Key Vault.
+- **Idle cost is close to zero.** Both apps scale to zero between uses; the
+  standing cost is the database and registry, roughly US$20-25/month. Token
+  spend is metered per use and the app reports each run's cost in the UI.
+- **Everything is declared.** One Bicep template owns the whole resource group,
+  previewable with `what-if` before any change. The two things a template
+  cannot express (container images, database content) are idempotent scripts.
+- **The model is a parameter.** The deployment swaps via template parameters and
+  the app follows the model name automatically, within the stated constraint:
+  multimodal with tool calling, prompts tuned against Claude Sonnet.
+
 ## Repository layout
 
 | Path | What it is |
