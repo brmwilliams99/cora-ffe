@@ -16,6 +16,21 @@ one secret in the whole stack (the app's demo login), held in Key Vault. The
 entire environment deploys from scratch into an empty resource group with two
 commands.
 
+## What it looks like
+
+![Cora analysing an interior render: upload, analysis, then numbered pins, legend and catalogue matches](docs/images/cora-demo.gif)
+
+*A real run on one of the sample renders (the analysis wait is sped up; it takes about 75 seconds).*
+
+Each pin is coloured by confidence (green high, amber medium, red low) and can be
+dragged or deleted in the browser. Items with no suitable catalogue product are
+flagged rather than forced into a match.
+
+<p>
+  <img src="docs/images/cora-annotated.png" alt="Annotated render with 15 numbered pins and a legend of identified items and catalogue matches" width="49%">
+  <img src="docs/images/cora-catalog-matches.png" alt="Catalogue matches table with product codes, suppliers and material costs" width="49%">
+</p>
+
 ## How it works
 
 A vision model (Claude Sonnet 4.6, hosted in Azure AI Foundry) identifies the
